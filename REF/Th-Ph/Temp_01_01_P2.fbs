@@ -1,0 +1,217 @@
+********************************************************************************
+NFM Analysis Setup Version=2.4  12:00:00 A1P1  ¿ù¿äÀÏ, 00 1 0001
+********************************************************************************
+Saving File Name    = D:\TEST\FF_DFT\P_Temp_01_01_P2
+  Save Format(Sequential)= 1
+--------------------------------------------------------------------------------
+Use Main  NF(0:not use, 1:use) =1
+Use Cross NF(0:not use, 1:use) =1
+--------------------------------------------------------------------------------
+Main NF Data File   =D:\TEST\Temp_01_01_P2.nfp
+  M-NF : X Start  = 1
+  M-NF : X Stop   = 63
+  M-NF : X Step   = 1
+  M-NF : Y Start  = 1
+  M-NF : Y Stop   = 63
+  M-NF : Y Step   = 1
+  Use Cross-Pol. in File =1
+--------------------------------------------------------------------------------
+Cross NF Data File  =D:\TEST\Temp_01_01_P2.nfp
+  C-NF : X Start  = 1
+  C-NF : X Stop   = 63
+  C-NF : X Step   = 1
+  C-NF : Y Start  = 1
+  C-NF : Y Stop   = 63
+  C-NF : Y Step   = 1
+  Use Cross-Pol. in File =1
+--------------------------------------------------------------------------------
+Apply Tie Scan of NF (0:not use, 1:use) = 0
+  Reserved
+  Reserved
+--------------------------------------------------------------------------------
+NF Analysis Type(0:Planar, 1:Cylindrical, 2:Spherical) =0
+--------------------------------------------------------------------------------
+Probe Compensation Method (0:Theory, 1:User defined, 2:No) =0
+Probe Component Application (0:Direct, 1:x/y/z) = 1
+User Defined Radiation Pattern File of Probe = *
+Change Probe Masurement Radius (0:No, 1:Yes) = 0
+  Probe Masurement Radius from Rotation Center [cm] = 0
+  Reserved
+  Reserved
+  Reserved
+  Reserved
+  Reserved
+  Reserved
+  Reserved
+  Reserved
+--------------------------------------------------------------------------------
+NF Normalization Position (0:Off, 1:Auto(Max Value)) =1
+  X [cm]= 0
+  Y [cm] = 0
+********************************************************************************
+Far-Field(FF) On (0:Off, 1:On) =1
+FF Method (0:FFT, 1:DFT)       =1
+--------------------------------------------------------------------------------
+FF Coordinate System (0:kx-ky, 1:Az-El, 2:Al-Be, 3:Th-Ph) =3
+FF Angle Unit (0:[deg], 1:[rad], 2:[/k0]) =0
+--------------------------------------------------------------------------------
+FF-FFT Data Dimension =128
+FF-FFT : Az start =0
+FF-FFT : Az stop  =0
+FF-FFT : Az step  =1
+FF-FFT Save Limit Region
+FF-FFT Save : X Start =-90
+FF-FFT Save : X Stop  =90
+FF-FFT Save : Y Start =-90
+FF-FFT Save : Y Stop  =90
+--------------------------------------------------------------------------------
+FF-DFT : X start =-180
+FF-DFT : X stop  =180
+FF-DFT : X step  =1
+FF-DFT : Y start =-90
+FF-DFT : Y stop  =90
+FF-DFT : Y step  =1
+--------------------------------------------------------------------------------
+Calculation FF Components
+FF Hor   Comp. =1
+FF Ver   Comp. =1
+FF Az    Comp. =1
+FF El    Comp. =1
+FF Alpha Comp. =1
+FF Beta  Comp. =1
+FF LHCP  Comp. =1
+FF RHCP  Comp. =1
+FF Theta Comp. =1
+FF Phi   Comp. =1
+--------------------------------------------------------------------------------
+FF Norm. On (0:Off, 1:On) =0
+FF Norm. Option (0:Max, 1:Option Value) =0
+FF Norm. Option Value [dB] =0
+--------------------------------------------------------------------------------
+FF Peak Gain Calculation
+Peak Gain : Power Error Boundary [dB] =0.01
+Peak Gain : Angle Error Boundary [deg]=0.01
+Gain Hor   =1
+Gain Ver   =1
+Gain Az    =1
+Gain El    =1
+Gain Alpha =1
+Gain Beta  =1
+Gain LHCP  =1
+Gain RHCP  =1
+Gain Theta =0
+Gain Phi   =0
+--------------------------------------------------------------------------------
+FF Beamwidth Calculation
+FF Beamwidth Level      [dB] =-3
+BW : Power Error Boundary [dB] =0.01
+BW : Angle Error Boundary [deg]=0.01
+BW Hor   =0
+BW Ver   =0
+BW Az    =0
+BW El    =0
+BW Alpha =0
+BW Beta  =0
+BW LHCP  =0
+BW RHCP  =0
+BW Theta =0
+BW Phi   =0
+--------------------------------------------------------------------------------
+FF Side Lobe Level Cal. On (0:Off, 1:On) = 1
+SLL : Power Error Boundary [dB] = 0
+SLL : Angle Error Boundary [deg]= 0
+  Reserved
+  Reserved
+  Reserved
+  Reserved
+  Reserved
+  Reserved
+  Reserved
+  Reserved
+  Reserved
+  Reserved
+********************************************************************************
+Main Plane Cut (0:Off, 1:On) =0
+  DFT Step [deg] = 0.1
+  Max. Angle Zero (0:No, 1:Yes) = 0
+  X Start [deg]  = 0
+    Stop  [deg]  = 0
+  Y Start [deg]  = 0
+    Stop  [deg]  = 0
+SatCom Spec (0:Off, 1:On) = 0
+  Reserved
+  Reserved
+  Reserved
+  Reserved
+  Reserved
+********************************************************************************
+MARS On (0:Off, 1:On) =0
+  N Margin         =0
+  AUT Center Position from Rotation Center (0:No, 1:Yes) = 0
+    - X [cm] = 0
+    - Y [cm] = 0
+    - Z [cm] = 0
+  Reserved
+  Reserved
+  Reserved
+  Reserved
+  Reserved
+  Reserved
+  Reserved
+  Reserved
+  Reserved
+  Reserved
+********************************************************************************
+Back-Projection(BP) On (0:Off, 1:On) =0
+BP Method (0:FFT, 1:DFT)          =0
+--------------------------------------------------------------------------------
+BP Surface Shape (0:Plane, 1:Cylinder, 2:Sphere) =0
+BP X  Position Unit (0:[cm],1:[wavelength]) =0
+BP Y  Position Unit (0:[cm],1:[wavelength]) =0
+--------------------------------------------------------------------------------
+BP-FFT Data Dimension =128
+BP-FFT : Az start =0
+BP-FFT : Az stop  =0
+BP-FFT : Az step  =1
+BP-FFT Save Limit Region
+BP-FFT Save : X Start =-30.24
+BP-FFT Save : X Stop  =30.72
+BP-FFT Save : Y Start =-30.24
+BP-FFT Save : Y Stop  =30.72
+--------------------------------------------------------------------------------
+BP-DFT : X start =-90
+BP-DFT : X stop  =90
+BP-DFT : X step  =1
+BP-DFT : Y start =-90
+BP-DFT : Y stop  =90
+BP-DFT : Y step  =1
+--------------------------------------------------------------------------------
+BP Z-axis Distance [cm] =0
+BP Radius [cm] =0
+--------------------------------------------------------------------------------
+Calculation BP Components
+BP X     Comp. =0
+BP Y     Comp. =0
+BP LHCP  Comp. =0
+BP RHCP  Comp. =0
+--------------------------------------------------------------------------------
+BP Norm. On (0:Off, 1:On) =1
+BP Norm. Option (0:Max, 1:Option Value) =0
+BP Norm. Option Value [dB] =0
+--------------------------------------------------------------------------------
+BP Position Offset
+BP X Offset =0
+BP Y Offset =0
+  Reserved
+  Reserved
+  Reserved
+  Reserved
+  Reserved
+  Reserved
+  Reserved
+  Reserved
+  Reserved
+  Reserved
+********************************************************************************
+End of NFM Analysis Setup Version=2.4
+********************************************************************************
