@@ -1,0 +1,3117 @@
+Temporary File= D:\TEST\FF_DFT\Temp_01_01_P2.fbs.tmp
+file unit=   1
+D:\TEST\FF_DFT\Temp_01_01_P2.fbs
+Setup File Version=2.4
+Setup File Version=     2.40000
+********************************************************************************
+NFM Analysis Setup Version=2.4  12:00:00 A1P1  월요일, 00 1 0001
+********************************************************************************
+Saving File Name    = D:\TEST\FF_DFT\P_Temp_01_01_P2
+  Save Format(Sequential)= 1
+--------------------------------------------------------------------------------
+Use Main  NF(0:not use, 1:use) =1
+Use Cross NF(0:not use, 1:use) =1
+--------------------------------------------------------------------------------
+Main NF Data File   =D:\TEST\Temp_01_01_P2.nfp
+  M-NF : X Start  = 1
+  M-NF : X Stop   = 63
+  M-NF : X Step   = 1
+  M-NF : Y Start  = 1
+  M-NF : Y Stop   = 63
+  M-NF : Y Step   = 1
+  Use Cross-Pol. in File =1
+--------------------------------------------------------------------------------
+Cross NF Data File  =D:\TEST\Temp_01_01_P2.nfp
+  C-NF : X Start  = 1
+  C-NF : X Stop   = 63
+  C-NF : X Step   = 1
+  C-NF : Y Start  = 1
+  C-NF : Y Stop   = 63
+  C-NF : Y Step   = 1
+  Use Cross-Pol. in File =1
+--------------------------------------------------------------------------------
+Apply Tie Scan of NF (0:not use, 1:use) = 0
+  Reserved
+  Reserved
+--------------------------------------------------------------------------------
+NF Analysis Type(0:Planar, 1:Cylindrical, 2:Spherical) =0
+--------------------------------------------------------------------------------
+Probe Compensation Method (0:Theory, 1:User defined, 2:No) =0
+Probe Component Application (0:Direct, 1:x/y/z) = 1
+User Defined Radiation Pattern File of Probe = *
+Change Probe Masurement Radius (0:No, 1:Yes) = 0
+  Probe Masurement Radius from Rotation Center [cm] = 0
+  Reserved
+  Reserved
+  Reserved
+  Reserved
+  Reserved
+  Reserved
+  Reserved
+  Reserved
+--------------------------------------------------------------------------------
+NF Normalization Position (0:Off, 1:Auto(Max Value)) =1
+  X [cm]= 0
+  Y [cm] = 0
+********************************************************************************
+Far-Field(FF) On (0:Off, 1:On) =1
+FF Method (0:FFT, 1:DFT)       =1
+--------------------------------------------------------------------------------
+FF Coordinate System (0:kx-ky, 1:Az-El, 2:Al-Be, 3:Th-Ph) =0
+FF Angle Unit (0:[deg], 1:[rad], 2:[/k0]) =0
+--------------------------------------------------------------------------------
+FF-FFT Data Dimension =128
+FF-FFT : Az start =0
+FF-FFT : Az stop  =0
+FF-FFT : Az step  =1
+FF-FFT Save Limit Region
+FF-FFT Save : X Start =-90
+FF-FFT Save : X Stop  =90
+FF-FFT Save : Y Start =-90
+FF-FFT Save : Y Stop  =90
+--------------------------------------------------------------------------------
+FF-DFT : X start =-89
+FF-DFT : X stop  =89
+FF-DFT : X step  =1
+FF-DFT : Y start =-89
+FF-DFT : Y stop  =89
+FF-DFT : Y step  =1
+--------------------------------------------------------------------------------
+Calculation FF Components
+FF Hor   Comp. =1
+FF Ver   Comp. =1
+FF Az    Comp. =1
+FF El    Comp. =1
+FF Alpha Comp. =1
+FF Beta  Comp. =1
+FF LHCP  Comp. =1
+FF RHCP  Comp. =1
+FF Theta Comp. =1
+FF Phi   Comp. =1
+--------------------------------------------------------------------------------
+FF Norm. On (0:Off, 1:On) =0
+FF Norm. Option (0:Max, 1:Option Value) =0
+FF Norm. Option Value [dB] =0
+--------------------------------------------------------------------------------
+FF Peak Gain Calculation
+Peak Gain : Power Error Boundary [dB] =0.01
+Peak Gain : Angle Error Boundary [deg]=0.01
+Gain Hor   =1
+Gain Ver   =1
+Gain Az    =1
+Gain El    =1
+Gain Alpha =1
+Gain Beta  =1
+Gain LHCP  =1
+Gain RHCP  =1
+Gain Theta =0
+Gain Phi   =0
+--------------------------------------------------------------------------------
+FF Beamwidth Calculation
+FF Beamwidth Level      [dB] =-3
+BW : Power Error Boundary [dB] =0.01
+BW : Angle Error Boundary [deg]=0.01
+BW Hor   =1
+BW Ver   =1
+BW Az    =1
+BW El    =1
+BW Alpha =1
+BW Beta  =1
+BW LHCP  =1
+BW RHCP  =1
+BW Theta =0
+BW Phi   =0
+--------------------------------------------------------------------------------
+FF Side Lobe Level Cal. On (0:Off, 1:On) = 1
+SLL : Power Error Boundary [dB] = 0
+SLL : Angle Error Boundary [deg]= 0
+  Reserved
+  Reserved
+  Reserved
+  Reserved
+  Reserved
+  Reserved
+  Reserved
+  Reserved
+  Reserved
+  Reserved
+********************************************************************************
+Main Plane Cut (0:Off, 1:On) =0
+  DFT Step [deg] = 0.1
+  Max. Angle Zero (0:No, 1:Yes) = 0
+  X Start [deg]  = 0
+    Stop  [deg]  = 0
+  Y Start [deg]  = 0
+    Stop  [deg]  = 0
+SatCom Spec (0:Off, 1:On) = 0
+  Reserved
+  Reserved
+  Reserved
+  Reserved
+  Reserved
+********************************************************************************
+MARS On (0:Off, 1:On) =0
+  N Margin         =0
+  AUT Center Position from Rotation Center (0:No, 1:Yes) = 0
+    - X [cm] = 0
+    - Y [cm] = 0
+    - Z [cm] = 0
+  Reserved
+  Reserved
+  Reserved
+  Reserved
+  Reserved
+  Reserved
+  Reserved
+  Reserved
+  Reserved
+  Reserved
+********************************************************************************
+Back-Projection(BP) On (0:Off, 1:On) =0
+BP Method (0:FFT, 1:DFT)          =0
+--------------------------------------------------------------------------------
+BP Surface Shape (0:Plane, 1:Cylinder, 2:Sphere) =0
+BP X  Position Unit (0:[cm],1:[wavelength]) =0
+BP Y  Position Unit (0:[cm],1:[wavelength]) =0
+--------------------------------------------------------------------------------
+BP-FFT Data Dimension =128
+BP-FFT : Az start =0
+BP-FFT : Az stop  =0
+BP-FFT : Az step  =1
+BP-FFT Save Limit Region
+BP-FFT Save : X Start =-30.24
+BP-FFT Save : X Stop  =30.72
+BP-FFT Save : Y Start =-30.24
+BP-FFT Save : Y Stop  =30.72
+--------------------------------------------------------------------------------
+BP-DFT : X start =-89
+BP-DFT : X stop  =89
+BP-DFT : X step  =1
+BP-DFT : Y start =-89
+BP-DFT : Y stop  =89
+BP-DFT : Y step  =1
+--------------------------------------------------------------------------------
+BP Z-axis Distance [cm] =0
+BP Radius [cm] =0
+--------------------------------------------------------------------------------
+Calculation BP Components
+BP X     Comp. =0
+BP Y     Comp. =0
+BP LHCP  Comp. =0
+BP RHCP  Comp. =0
+--------------------------------------------------------------------------------
+BP Norm. On (0:Off, 1:On) =1
+BP Norm. Option (0:Max, 1:Option Value) =0
+BP Norm. Option Value [dB] =0
+--------------------------------------------------------------------------------
+BP Position Offset
+BP X Offset =0
+BP Y Offset =0
+  Reserved
+  Reserved
+  Reserved
+  Reserved
+  Reserved
+  Reserved
+  Reserved
+  Reserved
+  Reserved
+  Reserved
+********************************************************************************
+End of NFM Analysis Setup Version=2.4
+********************************************************************************
+----------------------------------------------------------------------------------------------------
+====================================================================================================
+Read_NFM_para_v1 : start
+----------------------------------------------------------------------------------------------------
+Read_NFM_Version
+NFM Version=1.0
+----------------------------------------------------------------------------------------------------
+NF File=D:\TEST\Temp_01_01_P2.nfp
+NF File Version=1.0       
+ ir=          2, ihead_dim=        500
+head(  2)= PNFM-NFD Version=1.0 : 2026-10-07             오후 2:09:34
+ch_tmp= PNFM
+ NFM_type=          0
+aut_radius[cm]=      .00000
+aut_width [cm]=     9.60000
+aut_height[cm]=     9.60000
+aut_ref=   -15.00000[dB]      .00000[deg]
+Freq[GHz]=    22.00000, lambda[cm]=     1.36269
+Probe type= OEWG-WR34-N
+prb_ref=   -11.25500[dB]   -96.27900[deg]
+Probe ref. file=c:\nfanal\cnf\nwr90.ref
+Probe width [cm]=      .43180
+Probe height[cm]=      .86360
+Probe radius[cm]=      .48277
+Distance : Probe<->AUT[cm]=     6.00000
+CNF meas. radius[cm]=      .00000
+Probe Tx/Rx= 0
+Probe Cross-Pol. in= 1
+System cal. [dB]=    13.51224
+System cal. file=c:\nfanal\cnf\sgh\sys_cal2.cal
+Scan Axis=X, Dim=   63
+Step Axis=Y, Dim=   63
+X-axis data no.=    63 Y-axis data no.=    63
+AUT caution : aut_radius[cm]=      .00000
+CNFM caution : m_radius[cm]=      .00000
+NFP Proc.=   1
+ch_tmp=  Z-axis     [cm]=      .00000
+z_pos( 1)=      .00000
+ch_tmp=Para -1: Port -1: LP: Roll = 90.00000
+r_pos( 1)=    90.00000
+ch_tmp=  Z-axis     [cm]=      .00000
+z_pos( 2)=      .00000
+ch_tmp=Para -1: Port -1: LP: Roll = 0.00000
+r_pos( 2)=      .00000
+r_pos( 1)=    90.00000
+r_pos( 2)=      .00000
+X range [cm]: start=   -14.88000, stop=    14.88000, step=      .48000, step_r=      .35224
+Y range [cm]: start=   -14.88000, stop=    14.88000, step=      .48000, step_r=      .35224
+Read_NFM_para_v1 : end
+====================================================================================================
+====================================================================================================
+Read_NF_dBdeg_cmat_nxp : start
+File=D:\TEST\Temp_01_01_P2.nfp
+실재 NF 데이터 크기 : ix_rd=   63, iy_rd=   63
+Data Range :
+ix1=    1, ix2=   63, ix3=    1, ix3_add=    1
+iy1=    1, iy2=   63, iy3=    1
+ch_tmp=Para -1: Port -1: LP: Roll = 90.00000
+ch_tmp=Power[dB] Emax=   -20.43419346 [dB]   -82.04611762 [deg] X[cm]=      1.92000 Y[cm]=    1.92000
+ch_tmp=Para -1: Port -1: LP: Roll = 90.00000
+ch_tmp=Power[dB] Emax=   -20.43419346 [dB]   -82.04611762 [deg] X[cm]=      1.92000 Y[cm]=    1.92000
+Probe Roll [deg]=    90.00000
+Read_NF_dBdeg_cmat_nxp : end
+====================================================================================================
+ Main NF
+ nfp_v.ixd=         63, nfp_v.iyd=         63
+ nfp_v.ixd=         63, nfp_v.iyd=         63
+====================================================================================================
+NFP_V : Parameters
+Frequency [GHz]=    22.00000 Wavelength=     1.36269 [cm]
+AUT X-position=      .00000 [cm]=      .00000 [wavelength]
+AUT Y-position=      .00000 [cm]=      .00000 [wavelength]
+AUT Z-position=      .00000 [cm]=      .00000 [wavelength]
+AUT Radius    =      .00000 [cm]=      .00000 [wavelength]
+AUT S11=   -15.00000[dB]=      .00000 [deg]
+AUT width =     9.60000 [cm]=     7.04488 [wavelength]
+    height=     9.60000 [cm]=     7.04488 [wavelength]
+NF X-axis=X : X dim =     63
+    Xstart [cm]=   -14.88000
+    Xstop  [cm]=    14.88000
+    Xstep       =      .48000 [cm]=      .35224 [lambda]
+NF Y-axis=Y : Y dim =     63
+    Ystart [cm]=   -14.88000
+    Ystop  [cm]=    14.88000
+    Ystep       =      .48000 [cm]=      .35224 [lambda]
+Probe Type= OEWG-WR34-N  0
+    width =      .43180 [cm]=      .31687 [wavelength]
+    height=      .86360 [cm]=      .63375 [wavelength]
+    radius=      .48277 [cm]=      .35427 [wavelength]
+       S11=   -11.25500 [dB]=   -96.27900 [deg]
+    Roll=    90.00000 [deg]
+Distance :Antenna <-> Probe =     6.00000 [cm]=     4.40305 [wavelength]
+CNFM radius=      .00000 [cm]=      .00000 [wavelength]
+System Cal.=    13.51224 [dB]
+====================================================================================================
+----------------------------------------------------------------------------------------------------
+Main NF Data Range : infm_xd=     63, infm_yd=     63
+ffp.infm_xy( 1)=      1
+ffp.infm_xy( 2)=     63
+ffp.infm_xy( 3)=      1
+ffp.infm_xy( 4)=      1
+ffp.infm_xy( 5)=     63
+ffp.infm_xy( 6)=      1
+====================================================================================================
+Read_NFM_para_v1 : start
+----------------------------------------------------------------------------------------------------
+Read_NFM_Version
+NFM Version=1.0
+----------------------------------------------------------------------------------------------------
+NF File=D:\TEST\Temp_01_01_P2.nfp
+NF File Version=1.0       
+ ir=          2, ihead_dim=        500
+head(  2)= PNFM-NFD Version=1.0 : 2026-10-07             오후 2:09:34
+ch_tmp= PNFM
+ NFM_type=          0
+aut_radius[cm]=      .00000
+aut_width [cm]=     9.60000
+aut_height[cm]=     9.60000
+aut_ref=   -15.00000[dB]      .00000[deg]
+Freq[GHz]=    22.00000, lambda[cm]=     1.36269
+Probe type= OEWG-WR34-N
+prb_ref=   -11.25500[dB]   -96.27900[deg]
+Probe ref. file=c:\nfanal\cnf\nwr90.ref
+Probe width [cm]=      .43180
+Probe height[cm]=      .86360
+Probe radius[cm]=      .48277
+Distance : Probe<->AUT[cm]=     6.00000
+CNF meas. radius[cm]=      .00000
+Probe Tx/Rx= 0
+Probe Cross-Pol. in= 1
+System cal. [dB]=    13.51224
+System cal. file=c:\nfanal\cnf\sgh\sys_cal2.cal
+Scan Axis=X, Dim=   63
+Step Axis=Y, Dim=   63
+X-axis data no.=    63 Y-axis data no.=    63
+AUT caution : aut_radius[cm]=      .00000
+CNFM caution : m_radius[cm]=      .00000
+NFP Proc.=   1
+ch_tmp=  Z-axis     [cm]=      .00000
+z_pos( 1)=      .00000
+ch_tmp=Para -1: Port -1: LP: Roll = 90.00000
+r_pos( 1)=    90.00000
+ch_tmp=  Z-axis     [cm]=      .00000
+z_pos( 2)=      .00000
+ch_tmp=Para -1: Port -1: LP: Roll = 0.00000
+r_pos( 2)=      .00000
+r_pos( 1)=    90.00000
+r_pos( 2)=      .00000
+X range [cm]: start=   -14.88000, stop=    14.88000, step=      .48000, step_r=      .35224
+Y range [cm]: start=   -14.88000, stop=    14.88000, step=      .48000, step_r=      .35224
+Read_NFM_para_v1 : end
+====================================================================================================
+ffp.infc_use_cross= 1
+====================================================================================================
+Read_NF_dBdeg_cmat_nxp : start
+File=D:\TEST\Temp_01_01_P2.nfp
+실재 NF 데이터 크기 : ix_rd=   63, iy_rd=   63
+Data Range :
+ix1=    1, ix2=   63, ix3=    1, ix3_add=    1
+iy1=    1, iy2=   63, iy3=    1
+ch_tmp=Para -1: Port -1: LP: Roll = 0.00000
+ch_tmp=Power[dB] Emax=   -20.43419346 [dB]   -82.04611762 [deg] X[cm]=      1.92000 Y[cm]=    1.92000
+ch_tmp=Para -1: Port -1: LP: Roll = 0.00000
+ch_tmp=Power[dB] Emax=   -20.43419346 [dB]   -20.43419346 [deg] X[cm]=      1.92000 Y[cm]=    1.92000
+Probe Roll [deg]=      .00000
+Read_NF_dBdeg_cmat_nxp : end
+====================================================================================================
+ Cross NF
+ nfp_h.ixd=         63, nfp_h.iyd=         63
+ nfp_h.ixd=         63, nfp_h.iyd=         63
+====================================================================================================
+NFP_H : Parameters
+Frequency [GHz]=    22.00000 Wavelength=     1.36269 [cm]
+AUT X-position=      .00000 [cm]=      .00000 [wavelength]
+AUT Y-position=      .00000 [cm]=      .00000 [wavelength]
+AUT Z-position=      .00000 [cm]=      .00000 [wavelength]
+AUT Radius    =      .00000 [cm]=      .00000 [wavelength]
+AUT S11=   -15.00000[dB]=      .00000 [deg]
+AUT width =     9.60000 [cm]=     7.04488 [wavelength]
+    height=     9.60000 [cm]=     7.04488 [wavelength]
+NF X-axis=X : X dim =     63
+    Xstart [cm]=   -14.88000
+    Xstop  [cm]=    14.88000
+    Xstep       =      .48000 [cm]=      .35224 [lambda]
+NF Y-axis=Y : Y dim =     63
+    Ystart [cm]=   -14.88000
+    Ystop  [cm]=    14.88000
+    Ystep       =      .48000 [cm]=      .35224 [lambda]
+Probe Type= OEWG-WR34-N  0
+    width =      .43180 [cm]=      .31687 [wavelength]
+    height=      .86360 [cm]=      .63375 [wavelength]
+    radius=      .48277 [cm]=      .35427 [wavelength]
+       S11=   -11.25500 [dB]=   -96.27900 [deg]
+    Roll=      .00000 [deg]
+Distance :Antenna <-> Probe =     6.00000 [cm]=     4.40305 [wavelength]
+CNFM radius=      .00000 [cm]=      .00000 [wavelength]
+System Cal.=    13.51224 [dB]
+====================================================================================================
+----------------------------------------------------------------------------------------------------
+Cross NF Data Range : infc_xd=     63, infc_yd=     63
+ffp.infc_xy( 1)=      1
+ffp.infc_xy( 2)=     63
+ffp.infc_xy( 3)=      1
+ffp.infc_xy( 4)=      1
+ffp.infc_xy( 5)=     63
+ffp.infc_xy( 6)=      1
+====================================================================================================
+Check Main & Cross Parameters
+====================================================================================================
+NF Norm. Position Option(0:User, 1:Auto(Max)) =  1
+  User Pos. X =      .00000 Y=      .00000
+ 
+----------------------------------------------------------------------------------------------------
+Hor-Pol NF Max=   -21.68609 [dB]    32.46484 [deg]
+ : Max. Pos. : X [cm] =     1.92000, Y [cm] =    -2.40000
+ 
+Ver-Pol NF Max=   -20.43419 [dB]   -82.04612 [deg]
+ : Max. Pos. : X [cm] =     1.92000, Y [cm] =     1.92000
+ 
+NF Normalized Value=   -20.43419 [dB]      .00000 [deg]
+----------------------------------------------------------------------------------------------------
+bpp.iBP_on =  0, bpp.iBP_FFT_DFT =  0
+----------------------------------------------------------------------------------------------------
+New NF H-pol : Xstart=   -14.88000 Xstop=    14.88000
+New NF H-pol : Ystart=   -14.88000 Ystop=    14.88000
+New NF V-pol : Xstart=   -14.88000 Xstop=    14.88000
+New NF V-pol : Ystart=   -14.88000 Ystop=    14.88000
+----------------------------------------------------------------------------------------------------
+Dimension Setting
+ffp.iFF_FFT_DFT= 1
+ ffp.iFF_FFT_coord=          0
+ ffp.iFF_FFT_k_unit=          0
+----------------------------------------------------------------------------------------------------
+Cal_Ramge_Dim
+ r_start=     -89.000000000000000, r_stop=      89.000000000000000
+ r_step=       1.000000000000000, r_limit=      90.000000000000000
+ idim_limit=      72001
+ 
+ r_start=     -89.000000000000000, r_stop=      89.000000000000000
+ r_step=       1.000000000000000
+ ir_dim=        179
+----------------------------------------------------------------------------------------------------
+----------------------------------------------------------------------------------------------------
+Cal_Ramge_Dim
+ r_start=     -89.000000000000000, r_stop=      89.000000000000000
+ r_step=       1.000000000000000, r_limit=      90.000000000000000
+ idim_limit=      72001
+ 
+ r_start=     -89.000000000000000, r_stop=      89.000000000000000
+ r_step=       1.000000000000000
+ ir_dim=        179
+----------------------------------------------------------------------------------------------------
+ffp.iFF_FFT_dim=    128
+FF Data Dimension : ixd=       179, iyd=       179
+FF-DFT
+FF-DFT
+ ffp.iff_yd=        179, irky_dim=        179
+FF rkx Range : Start=    -6.28223 Stop=     6.28223 Data No=       179
+FF rky Range : Start=    -6.28223 Stop=     6.28223 Data No=       179
+----------------------------------------------------------------------------------------------------
+Gain_c_dB=    21.98420
+AUT Ref.=   -15.00000      .00000
+a_mistach=     1.03266
+p_mistach=     1.08097
+m_mistach=     1.11627
+m_mistach [dB]=      .47768
+Sys. cal.[dB]=    13.51224
+NF max.  [dB]=   -20.43419
+Loss     [dB]=nf_max_dB-sys_cal=   -33.94643
+Gain_m0=Gain_c_dB+m_mismatch+ffp_m.mloss=   -11.48455
+cGain_m0=      .26655      .00000
+m_csys=      .26655   -11.48455[dB]
+FF Data Dimension : irkx_dim=       179, irky_dim=       179 : Total Data No.=     32041
+ ffp.iprb_comp_method(0=Theory, 1=User defined, 2=None)=          0
+================================================================================
+ Sub aoewg_gain       : start ****
+ m_freq=      22.000000000000000
+ iprb_type=          0
+ oewg_ar=  6.337460639376635E-001
+ oewg_br=  3.168730319688318E-001
+ oewg_ref=  (-2.993285929603663E-002,-2.720425698037706E-001)
+------------------------------------------------------------
+Sub aoewg_gain:
+oewg_g15=     6.08349978[dB]
+C0_15   =      .21011270
+oewg_g13=     5.88058019[dB]
+C0_13   =      .19021104
+oewg_gr =     5.98585633[dB]
+C0_r    =      .15409735
+SW Gain =  -100.00000000[dB]
+Selected Value : iprb_type=  0
+oewg_gain =     5.88058019[dB]
+oewg_egain=     1.96801774
+oewg_C0  =      .15409735
+------------------------------------------------------------
+ Sub aoewg_gain       : End
+================================================================================
+----------------------------------------------------------------------------------------------------
+Probe 보상계수 계산
+ NF H-pol Probe Angle[deg]=  0.000000000000000E+000
+ NF V-pol Probe Angle[deg]=      90.000000000000000
+Prb_a_h : Max=      .00000 [dB]      .00000 [deg]     90     90
+Prb_b_h : Max=   -11.14045 [dB]    -9.70834 [deg]     47     47
+Prb_a_v : Max=   -11.14045 [dB]    -9.70834 [deg]    133    133
+Prb_b_v : Max=      .00000 [dB]      .00000 [deg]     90     90
+----------------------------------------------------------------------------------------------------
+AUT NF data로부터 Enf => PWS_x, PWS_y
+PWS_x : Max=  25.5093848 [dB]   32.826858 [deg]     91     90
+PWS_y : Max=  25.8026442 [dB]  -59.486434 [deg]     91     90
+NF data로부터 Enf => PWS_x, PWS_y 완료
+----------------------------------------------------------------------------------------------------
+AUT의 PWS : Probe 보상완료
+PWS_x : Max=   8.1438757 [dB]   32.827989 [deg]     91     90
+PWS_y : Max=   8.4399710 [dB]  -59.487119 [deg]     91     90
+----------------------------------------------------------------------------------------------------
+이격거리에 따른 PWS 위상보상
+nfp.ap_zdist [cm]=     6.00000 =     4.40305 [wavelength]
+----------------------------------------------------------------------------------------------------
+isel_cgb
+icomp=   1   1   1   1   1   1
+icomp=   2   1   1   1   1   1
+icomp=   3   1   1   1   1   1
+icomp=   4   1   0   0   0   0
+icomp=   5   1   1   1   1   1
+ff_comp1 : Max=     8.14388     91     90
+ff_comp2 : Max=     8.43865     91     90
+ Component transformation finished
+----------------------------------------------------------------------------------------------------
+cal_fix_gain : start
+ ig=          3
+ ikx_max=         91, iky_max=         90
+ gain1_dB=       8.143875728991699, gain2_dB=       8.438648029556195
+ dir_kx=       1.000000000054047, dir_ky=  0.000000000000000E+000
+ dir_al=       1.000000000054047, dir_be=  0.000000000000000E+000
+ dir_az=       1.000000000108094, dir_el=  0.000000000000000E+000
+ dir_th=       1.000000000107890, dir_ph=  0.000000000000000E+000
+ ig=          2
+ ikx_max=         91, iky_max=         90
+ gain1_dB=       8.143875728991699, gain2_dB=       8.438648029556195
+ dir_kx=       1.000000000054047, dir_ky=  0.000000000000000E+000
+ dir_al=       1.000000000054047, dir_be=  0.000000000000000E+000
+ dir_az=       1.000000000108094, dir_el=  0.000000000000000E+000
+ dir_th=       1.000000000107890, dir_ph=  0.000000000000000E+000
+ ig=          1
+ ikx_max=         91, iky_max=         90
+ gain1_dB=       8.143875728991699, gain2_dB=       8.438648029556195
+ dir_kx=       1.000000000054047, dir_ky=  0.000000000000000E+000
+ dir_al=       1.000000000054047, dir_be=  0.000000000000000E+000
+ dir_az=       1.000000000108094, dir_el=  0.000000000000000E+000
+ dir_th=       1.000000000107890, dir_ph=  0.000000000000000E+000
+ 
+Axial Ratio
+ ig=          1
+ Exl =        8.143875728991699      177.685572876012200
+ Eyr =        8.438648029556195       85.370464896909990
+ AR1=      13.502252558327780, AR2=  7.120092334791109E-001
+ AR1-AR2=      12.790243324848670, AR1+AR2=      14.214261791806890
+ dif_phs[deg] (Eyr/Exl) =      -92.315107979102240
+ AR_dB =  -4.584550313210118E-001
+ Tilt_ang[deg] =      -65.019872949027760
+ ig=          2
+ Exl =        8.143875728991699      177.685572876012200
+ Eyr =        8.438648029556195       85.370464896909990
+ AR1=      13.502252558327780, AR2=  7.120092334791109E-001
+ AR1-AR2=      12.790243324848670, AR1+AR2=      14.214261791806890
+ dif_phs[deg] (Eyr/Exl) =      -92.315107979102240
+ AR_dB =  -4.584550313210118E-001
+ Tilt_ang[deg] =      -65.019872949027760
+ ig=          3
+ Exl =        8.143875728991699      177.685572876012200
+ Eyr =        8.438648029556195       85.370464896909990
+ AR1=      13.502252558327780, AR2=  7.120092334791109E-001
+ AR1-AR2=      12.790243324848670, AR1+AR2=      14.214261791806890
+ dif_phs[deg] (Eyr/Exl) =      -92.315107979102240
+ AR_dB =  -4.584550313210118E-001
+ Tilt_ang[deg] =      -65.019872949027760
+----------------------------------------------------------------------------------------------------
+====================================================================================================
+PNF_find_Gain : start
+icoord=  0
+isel_comp=  1, isel_mc=  3
+Error Limit : [dB]=      .00010, [deg]=      .00010
+ gain_loop_limit_no=      20.000000
+--------------------------------------------------------------------------------
+Gain
+Tot=Hor+Ver [dBi] =    11.30406
+Hor [dBi] =     8.14388
+Ver [dBi] =     8.43865
+Gain error[dB]  =      .01000
+Gain error[deg] =      .01000
+dir_kx [deg]=     1.00000
+dir_ky [deg]=      .00000
+dir_az [deg]=     1.00000
+dir_el [deg]=      .00000
+dir_al [deg]=     1.00000
+dir_be [deg]=      .00000
+dir_th [deg]=     1.00000
+dir_ph [deg]=      .00000
+AR     [dB] =     -.45846
+Tilt   [deg]=   -65.01987
+--------------------------------------------------------------------------------
+Old Gain[dB]=       11.3040622717, ckx[deg]=        1.0000000001, cky[deg]=         .0000000000
+New Gain[dB]=       11.3734230389, ckx[deg]=         .5000000000, cky[deg]=         .5000000001, dif_dB =         .0693607673, Angle Step[deg]=        1.0000000000
+ Gain.dB_err=  1.000000000000000E-002, Gain.deg_err=  1.000000000000000E-002
+ ckx_step=  5.000000000000000E-001, iloop_c=          1
+Old Gain[dB]=       11.3734230389, ckx[deg]=         .5000000000, cky[deg]=         .5000000001
+New Gain[dB]=       11.3575987552, ckx[deg]=         .7500000000, cky[deg]=         .2500000001, dif_dB =        -.0158242837, Angle Step[deg]=         .5000000000
+ Gain.dB_err=  1.000000000000000E-002, Gain.deg_err=  1.000000000000000E-002
+ ckx_step=  2.500000000000000E-001, iloop_c=          2
+Old Gain[dB]=       11.3734230389, ckx[deg]=         .5000000000, cky[deg]=         .5000000001
+New Gain[dB]=       11.3702207197, ckx[deg]=         .6250000000, cky[deg]=         .3750000001, dif_dB =        -.0032023192, Angle Step[deg]=         .2500000000
+ Gain.dB_err=  1.000000000000000E-002, Gain.deg_err=  1.000000000000000E-002
+ ckx_step=  1.250000000000000E-001, iloop_c=          3
+Old Gain[dB]=       11.3734230389, ckx[deg]=         .5000000000, cky[deg]=         .5000000001
+New Gain[dB]=       11.3730009946, ckx[deg]=         .5625000000, cky[deg]=         .4375000001, dif_dB =        -.0004220443, Angle Step[deg]=         .1250000000
+ Gain.dB_err=  1.000000000000000E-002, Gain.deg_err=  1.000000000000000E-002
+ ckx_step=  6.250000000000000E-002, iloop_c=          4
+Old Gain[dB]=       11.3734230389, ckx[deg]=         .5000000000, cky[deg]=         .5000000001
+New Gain[dB]=       11.3735071451, ckx[deg]=         .5312500000, cky[deg]=         .4687500002, dif_dB =         .0000841062, Angle Step[deg]=         .0625000000
+ Gain.dB_err=  1.000000000000000E-002, Gain.deg_err=  1.000000000000000E-002
+ ckx_step=  3.125000000000000E-002, iloop_c=          5
+Old Gain[dB]=       11.3735071451, ckx[deg]=         .5312500000, cky[deg]=         .4687500002
+New Gain[dB]=       11.3736721783, ckx[deg]=         .5468750000, cky[deg]=         .4843750002, dif_dB =         .0001650332, Angle Step[deg]=         .0312500000
+ Gain.dB_err=  1.000000000000000E-002, Gain.deg_err=  1.000000000000000E-002
+ ckx_step=  1.562500000000000E-002, iloop_c=          6
+Old Gain[dB]=       11.3736721783, ckx[deg]=         .5468750000, cky[deg]=         .4843750002
+New Gain[dB]=       11.3737039549, ckx[deg]=         .5390625000, cky[deg]=         .4921875001, dif_dB =         .0000317766, Angle Step[deg]=         .0156250000
+ Gain.dB_err=  1.000000000000000E-002, Gain.deg_err=  1.000000000000000E-002
+ ckx_step=  7.812500000000000E-003, iloop_c=          7
+Old Gain[dB]=       11.3737039549, ckx[deg]=         .5390625000, cky[deg]=         .4921875001
+New Gain[dB]=       11.3737085552, ckx[deg]=         .5429687500, cky[deg]=         .4960937502, dif_dB =         .0000046004, Angle Step[deg]=         .0078125000
+ Gain.dB_err=  1.000000000000000E-002, Gain.deg_err=  1.000000000000000E-002
+ Exl =        8.202079060155551       30.778970381046130
+ Eyr =        8.518959181236172      -61.197498031759460
+ AR1=      13.720528982587660, AR2=  6.884480971755675E-001
+ AR1-AR2=      13.032080885412090, AR1+AR2=      14.408977079763220
+ dif_phs[deg] (Eyr/Exl) =      -91.976468412805590
+ AR_dB =  -4.361938371307691E-001
+ Tilt_ang[deg] =      -68.307498615183690
+--------------------------------------------------------------------------------
+Gain
+Tot=Hor+Ver [dBi] =    11.37371
+Hor [dBi] =     8.20208
+Ver [dBi] =     8.51896
+Gain error[dB]  =      .01000
+Gain error[deg] =      .01000
+dir_kx [deg]=      .54297
+dir_ky [deg]=      .49609
+dir_az [deg]=      .54299
+dir_el [deg]=      .49609
+dir_al [deg]=      .54297
+dir_be [deg]=      .49616
+dir_th [deg]=      .73549
+dir_ph [deg]=    42.41705
+AR     [dB] =     -.43619
+Tilt   [deg]=   -68.30750
+--------------------------------------------------------------------------------
+PNF_find_Gain : end
+====================================================================================================
+====================================================================================================
+PNF_find_Gain : start
+icoord=  0
+isel_comp=  1, isel_mc=  1
+Error Limit : [dB]=      .00010, [deg]=      .00010
+ gain_loop_limit_no=      20.000000
+--------------------------------------------------------------------------------
+Gain
+Tot=Hor+Ver [dBi] =    11.37371
+Hor [dBi] =     8.20208
+Ver [dBi] =     8.51896
+Gain error[dB]  =      .01000
+Gain error[deg] =      .01000
+dir_kx [deg]=      .54297
+dir_ky [deg]=      .49609
+dir_az [deg]=      .54299
+dir_el [deg]=      .49609
+dir_al [deg]=      .54297
+dir_be [deg]=      .49616
+dir_th [deg]=      .73549
+dir_ph [deg]=    42.41705
+AR     [dB] =     -.43619
+Tilt   [deg]=   -68.30750
+--------------------------------------------------------------------------------
+Old Gain[dB]=        8.2020790602, ckx[deg]=         .5429687500, cky[deg]=         .4960937502
+New Gain[dB]=        8.1382033139, ckx[deg]=        1.0429687501, cky[deg]=        -.0039062500, dif_dB =        -.0638757463, Angle Step[deg]=        1.0000000000
+ Gain.dB_err=  1.000000000000000E-002, Gain.deg_err=  1.000000000000000E-002
+ ckx_step=  5.000000000000000E-001, iloop_c=          1
+Old Gain[dB]=        8.2020790602, ckx[deg]=         .5429687500, cky[deg]=         .4960937502
+New Gain[dB]=        8.1887231305, ckx[deg]=         .2929687500, cky[deg]=         .2460937501, dif_dB =        -.0133559297, Angle Step[deg]=         .5000000000
+ Gain.dB_err=  1.000000000000000E-002, Gain.deg_err=  1.000000000000000E-002
+ ckx_step=  2.500000000000000E-001, iloop_c=          2
+Old Gain[dB]=        8.2020790602, ckx[deg]=         .5429687500, cky[deg]=         .4960937502
+New Gain[dB]=        8.2019696898, ckx[deg]=         .4179687500, cky[deg]=         .3710937501, dif_dB =        -.0001093704, Angle Step[deg]=         .2500000000
+ Gain.dB_err=  1.000000000000000E-002, Gain.deg_err=  1.000000000000000E-002
+ ckx_step=  1.250000000000000E-001, iloop_c=          3
+Old Gain[dB]=        8.2020790602, ckx[deg]=         .5429687500, cky[deg]=         .4960937502
+New Gain[dB]=        8.2036578165, ckx[deg]=         .4804687500, cky[deg]=         .4335937501, dif_dB =         .0015787563, Angle Step[deg]=         .1250000000
+ Gain.dB_err=  1.000000000000000E-002, Gain.deg_err=  1.000000000000000E-002
+ ckx_step=  6.250000000000000E-002, iloop_c=          4
+Old Gain[dB]=        8.2036578165, ckx[deg]=         .4804687500, cky[deg]=         .4335937501
+New Gain[dB]=        8.2035470469, ckx[deg]=         .4492187500, cky[deg]=         .4648437501, dif_dB =        -.0001107696, Angle Step[deg]=         .0625000000
+ Gain.dB_err=  1.000000000000000E-002, Gain.deg_err=  1.000000000000000E-002
+ ckx_step=  3.125000000000000E-002, iloop_c=          5
+Old Gain[dB]=        8.2036578165, ckx[deg]=         .4804687500, cky[deg]=         .4335937501
+New Gain[dB]=        8.2036660484, ckx[deg]=         .4648437500, cky[deg]=         .4492187501, dif_dB =         .0000082319, Angle Step[deg]=         .0312500000
+ Gain.dB_err=  1.000000000000000E-002, Gain.deg_err=  1.000000000000000E-002
+ ckx_step=  1.562500000000000E-002, iloop_c=          6
+Old Gain[dB]=        8.2036660484, ckx[deg]=         .4648437500, cky[deg]=         .4492187501
+New Gain[dB]=        8.2036778270, ckx[deg]=         .4726562500, cky[deg]=         .4414062501, dif_dB =         .0000117787, Angle Step[deg]=         .0156250000
+ Gain.dB_err=  1.000000000000000E-002, Gain.deg_err=  1.000000000000000E-002
+ ckx_step=  7.812500000000000E-003, iloop_c=          7
+Old Gain[dB]=        8.2036778270, ckx[deg]=         .4726562500, cky[deg]=         .4414062501
+New Gain[dB]=        8.2036759125, ckx[deg]=         .4687500000, cky[deg]=         .4453125001, dif_dB =        -.0000019145, Angle Step[deg]=         .0078125000
+ Gain.dB_err=  1.000000000000000E-002, Gain.deg_err=  1.000000000000000E-002
+ Exl =        8.203677827021730       30.784323667016370
+ Eyr =        8.514000273988884      -61.234347740122960
+ AR1=      13.714848529786150, AR2=  6.877387682309650E-001
+ AR1-AR2=      13.027109761555190, AR1+AR2=      14.402587298017120
+ dif_phs[deg] (Eyr/Exl) =      -92.018671407139340
+ AR_dB =  -4.359244392073404E-001
+ Tilt_ang[deg] =      -67.705739442440300
+--------------------------------------------------------------------------------
+Gain
+Tot=Hor+Ver [dBi] =    11.37371
+Hor [dBi] =     8.20368
+Ver [dBi] =     8.51400
+Gain error[dB]  =      .01000
+Gain error[deg] =      .01000
+dir_kx [deg]=      .47266
+dir_ky [deg]=      .44141
+dir_az [deg]=      .47267
+dir_el [deg]=      .44141
+dir_al [deg]=      .47266
+dir_be [deg]=      .44145
+dir_th [deg]=      .64672
+dir_ph [deg]=    43.04197
+AR     [dB] =     -.43592
+Tilt   [deg]=   -67.70574
+--------------------------------------------------------------------------------
+PNF_find_Gain : end
+====================================================================================================
+====================================================================================================
+PNF_find_Gain : start
+icoord=  0
+isel_comp=  1, isel_mc=  2
+Error Limit : [dB]=      .00010, [deg]=      .00010
+ gain_loop_limit_no=      20.000000
+--------------------------------------------------------------------------------
+Gain
+Tot=Hor+Ver [dBi] =    11.37371
+Hor [dBi] =     8.20208
+Ver [dBi] =     8.51896
+Gain error[dB]  =      .01000
+Gain error[deg] =      .01000
+dir_kx [deg]=      .54297
+dir_ky [deg]=      .49609
+dir_az [deg]=      .54299
+dir_el [deg]=      .49609
+dir_al [deg]=      .54297
+dir_be [deg]=      .49616
+dir_th [deg]=      .73549
+dir_ph [deg]=    42.41705
+AR     [dB] =     -.43619
+Tilt   [deg]=   -68.30750
+--------------------------------------------------------------------------------
+Old Gain[dB]=        8.5189591812, ckx[deg]=         .5429687500, cky[deg]=         .4960937502
+New Gain[dB]=        8.4353116255, ckx[deg]=         .0429687500, cky[deg]=         .9960937503, dif_dB =        -.0836475557, Angle Step[deg]=        1.0000000000
+ Gain.dB_err=  1.000000000000000E-002, Gain.deg_err=  1.000000000000000E-002
+ ckx_step=  5.000000000000000E-001, iloop_c=          1
+Old Gain[dB]=        8.5189591812, ckx[deg]=         .5429687500, cky[deg]=         .4960937502
+New Gain[dB]=        8.4987288320, ckx[deg]=         .2929687500, cky[deg]=         .7460937502, dif_dB =        -.0202303492, Angle Step[deg]=         .5000000000
+ Gain.dB_err=  1.000000000000000E-002, Gain.deg_err=  1.000000000000000E-002
+ ckx_step=  2.500000000000000E-001, iloop_c=          2
+Old Gain[dB]=        8.5189591812, ckx[deg]=         .5429687500, cky[deg]=         .4960937502
+New Gain[dB]=        8.5165623372, ckx[deg]=         .6679687500, cky[deg]=         .6210937502, dif_dB =        -.0023968440, Angle Step[deg]=         .2500000000
+ Gain.dB_err=  1.000000000000000E-002, Gain.deg_err=  1.000000000000000E-002
+ ckx_step=  1.250000000000000E-001, iloop_c=          3
+Old Gain[dB]=        8.5189591812, ckx[deg]=         .5429687500, cky[deg]=         .4960937502
+New Gain[dB]=        8.5198113470, ckx[deg]=         .6054687500, cky[deg]=         .5585937502, dif_dB =         .0008521658, Angle Step[deg]=         .1250000000
+ Gain.dB_err=  1.000000000000000E-002, Gain.deg_err=  1.000000000000000E-002
+ ckx_step=  6.250000000000000E-002, iloop_c=          4
+Old Gain[dB]=        8.5198113470, ckx[deg]=         .6054687500, cky[deg]=         .5585937502
+New Gain[dB]=        8.5198976060, ckx[deg]=         .5742187500, cky[deg]=         .5273437501, dif_dB =         .0000862590, Angle Step[deg]=         .0625000000
+ Gain.dB_err=  1.000000000000000E-002, Gain.deg_err=  1.000000000000000E-002
+ ckx_step=  3.125000000000000E-002, iloop_c=          5
+Old Gain[dB]=        8.5198976060, ckx[deg]=         .5742187500, cky[deg]=         .5273437501
+New Gain[dB]=        8.5199825980, ckx[deg]=         .5898437500, cky[deg]=         .5429687502, dif_dB =         .0000849919, Angle Step[deg]=         .0312500000
+ Gain.dB_err=  1.000000000000000E-002, Gain.deg_err=  1.000000000000000E-002
+ ckx_step=  1.562500000000000E-002, iloop_c=          6
+Old Gain[dB]=        8.5199825980, ckx[deg]=         .5898437500, cky[deg]=         .5429687502
+New Gain[dB]=        8.5200231203, ckx[deg]=         .5820312500, cky[deg]=         .5507812501, dif_dB =         .0000405223, Angle Step[deg]=         .0156250000
+ Gain.dB_err=  1.000000000000000E-002, Gain.deg_err=  1.000000000000000E-002
+ ckx_step=  7.812500000000000E-003, iloop_c=          7
+Old Gain[dB]=        8.5200231203, ckx[deg]=         .5820312500, cky[deg]=         .5507812501
+New Gain[dB]=        8.5200277092, ckx[deg]=         .5781250000, cky[deg]=         .5546875001, dif_dB =         .0000045889, Angle Step[deg]=         .0078125000
+ Gain.dB_err=  1.000000000000000E-002, Gain.deg_err=  1.000000000000000E-002
+ Exl =        8.198641522211258       30.708459953125960
+ Eyr =        8.520027709160113      -61.224807216164760
+ AR1=      13.717048661109750, AR2=  6.864485153800294E-001
+ AR1-AR2=      13.030600145729730, AR1+AR2=      14.403497176489780
+ dif_phs[deg] (Eyr/Exl) =      -91.933267169290720
+ AR_dB =  -4.350353350104366E-001
+ Tilt_ang[deg] =      -68.824817467279190
+--------------------------------------------------------------------------------
+Gain
+Tot=Hor+Ver [dBi] =    11.37371
+Hor [dBi] =     8.19864
+Ver [dBi] =     8.52003
+Gain error[dB]  =      .01000
+Gain error[deg] =      .01000
+dir_kx [deg]=      .57813
+dir_ky [deg]=      .55469
+dir_az [deg]=      .57815
+dir_el [deg]=      .55469
+dir_al [deg]=      .57813
+dir_be [deg]=      .55477
+dir_th [deg]=      .80120
+dir_ph [deg]=    43.81478
+AR     [dB] =     -.43504
+Tilt   [deg]=   -68.82482
+--------------------------------------------------------------------------------
+PNF_find_Gain : end
+====================================================================================================
+====================================================================================================
+PNF_find_BW : start
+icoord=  0
+isel_comp=  1, isel_mc=  3
+Error Limit : [dB]=      .00010, [deg]=      .00010
+BW.comp=Tot=H+V
+Gain [dB]=    11.37371, Az[deg]=      .54299, El[deg]=      .49609
+Target [dB]=     8.37371
+Angle Step Limit[deg]=      .00010
+PNF_find_BW : end
+====================================================================================================
+====================================================================================================
+PNF_find_BW : start
+icoord=  0
+isel_comp=  1, isel_mc=  1
+Error Limit : [dB]=      .00010, [deg]=      .00010
+BW.comp=Hor
+Gain1 [dB]=     8.20368, Az[deg]=      .47267, El[deg]=      .44141
+Target [dB]=     5.20368
+Angle Step Limit[deg]=      .00010
+PNF_find_BW : end
+====================================================================================================
+====================================================================================================
+PNF_find_BW : start
+icoord=  0
+isel_comp=  1, isel_mc=  2
+Error Limit : [dB]=      .00010, [deg]=      .00010
+BW.comp=Ver
+Gain2 [dB]=     8.52003, Az[deg]=      .57815, El[deg]=      .55469
+Target [dB]=     5.52003
+Angle Step Limit[deg]=      .00010
+PNF_find_BW : end
+====================================================================================================
+--------------------------------------------------------------------------------
+Beamwidth
+Hor
+BW Level[dB] =    -3.00000
+BW error[dB] =      .01000
+BW error[deg]=      .01000
+     kx [deg]=     7.67969
+     kx1[deg]=    -3.18359
+     kx2[deg]=     4.49609
+     ky [deg]=     7.34375
+     ky1[deg]=    -3.19141
+     ky2[deg]=     4.15234
+     az [deg]=     7.67992
+     az1[deg]=    -3.18369
+     az2[deg]=     4.49623
+     el [deg]=     7.34375
+     el1[deg]=    -3.19141
+     el2[deg]=     4.15234
+     al [deg]=     7.67969
+     al1[deg]=    -3.18359
+     al2[deg]=     4.49609
+     be [deg]=     7.36009
+     be1[deg]=    -3.19657
+     be2[deg]=     4.16352
+--------------------------------------------------------------------------------
+--------------------------------------------------------------------------------
+Beamwidth
+Ver
+BW Level[dB] =    -3.00000
+BW error[dB] =      .01000
+BW error[deg]=      .01000
+     kx [deg]=     7.00000
+     kx1[deg]=    -2.94531
+     kx2[deg]=     4.05469
+     ky [deg]=     7.30469
+     ky1[deg]=    -3.07813
+     ky2[deg]=     4.22656
+     az [deg]=     7.00033
+     az1[deg]=    -2.94545
+     az2[deg]=     4.05488
+     el [deg]=     7.30469
+     el1[deg]=    -3.07813
+     el2[deg]=     4.22656
+     al [deg]=     7.00000
+     al1[deg]=    -2.94531
+     al2[deg]=     4.05469
+     be [deg]=     7.32136
+     be1[deg]=    -3.08288
+     be2[deg]=     4.23848
+--------------------------------------------------------------------------------
+--------------------------------------------------------------------------------
+Beamwidth
+Tot=H+V
+BW Level[dB] =    -3.00000
+BW error[dB] =      .01000
+BW error[deg]=      .01000
+     kx [deg]=     7.32813
+     kx1[deg]=    -3.05859
+     kx2[deg]=     4.26953
+     ky [deg]=     7.32813
+     ky1[deg]=    -3.13672
+     ky2[deg]=     4.19141
+     az [deg]=     7.32840
+     az1[deg]=    -3.05871
+     az2[deg]=     4.26969
+     el [deg]=     7.32813
+     el1[deg]=    -3.13672
+     el2[deg]=     4.19141
+     al [deg]=     7.32813
+     al1[deg]=    -3.05859
+     al2[deg]=     4.26953
+     be [deg]=     7.34468
+     be1[deg]=    -3.14170
+     be2[deg]=     4.20298
+--------------------------------------------------------------------------------
+--------------------------------------------------------------------------------
+Side Lobe Level
+comp=Hor/G_Hor
+SLL      [dB] =    -9.93525
+SLL error[dB] =      .00000
+SLL error[deg]=      .00000
+  dir_kx [deg]=   -11.00000
+  dir_ky [deg]=      .00000
+  dir_az [deg]=   -11.00000
+  dir_el [deg]=      .00000
+  dir_al [deg]=   -11.00000
+  dir_be [deg]=      .00000
+  dir_th [deg]=    11.00000
+  dir_ph [deg]=   180.00000
+--------------------------------------------------------------------------------
+--------------------------------------------------------------------------------
+Side Lobe Level
+comp=Ver/G_Ver
+SLL      [dB] =    -9.11684
+SLL error[dB] =      .00000
+SLL error[deg]=      .00000
+  dir_kx [deg]=   -10.00000
+  dir_ky [deg]=    -1.00000
+  dir_az [deg]=   -10.00154
+  dir_el [deg]=    -1.00000
+  dir_al [deg]=   -10.00000
+  dir_be [deg]=      .00000
+  dir_th [deg]=    10.05090
+  dir_ph [deg]=  -174.26079
+--------------------------------------------------------------------------------
+--------------------------------------------------------------------------------
+Side Lobe Level
+comp=Tot=H+V/G_Tot
+SLL      [dB] =    -9.55424
+SLL error[dB] =      .00000
+SLL error[deg]=      .00000
+  dir_kx [deg]=   -11.00000
+  dir_ky [deg]=      .00000
+  dir_az [deg]=   -11.00000
+  dir_el [deg]=      .00000
+  dir_al [deg]=   -11.00000
+  dir_be [deg]=      .00000
+  dir_th [deg]=    11.00000
+  dir_ph [deg]=   180.00000
+--------------------------------------------------------------------------------
+--------------------------------------------------------------------------------
+Side Lobe Level
+comp=Hor/G_Hor
+SLL      [dB] =    -9.93525
+SLL error[dB] =      .00000
+SLL error[deg]=      .00000
+  dir_kx [deg]=   -11.00000
+  dir_ky [deg]=      .00000
+  dir_az [deg]=   -11.00000
+  dir_el [deg]=      .00000
+  dir_al [deg]=   -11.00000
+  dir_be [deg]=      .00000
+  dir_th [deg]=    11.00000
+  dir_ph [deg]=   180.00000
+--------------------------------------------------------------------------------
+--------------------------------------------------------------------------------
+Side Lobe Level
+comp=Ver/G_Ver
+SLL      [dB] =    -9.16893
+SLL error[dB] =      .00000
+SLL error[deg]=      .00000
+  dir_kx [deg]=   -10.00000
+  dir_ky [deg]=      .00000
+  dir_az [deg]=   -10.00000
+  dir_el [deg]=      .00000
+  dir_al [deg]=   -10.00000
+  dir_be [deg]=      .00000
+  dir_th [deg]=    10.00000
+  dir_ph [deg]=   180.00000
+--------------------------------------------------------------------------------
+--------------------------------------------------------------------------------
+Side Lobe Level
+comp=Tot=H+V/G_Tot
+SLL      [dB] =    -9.55424
+SLL error[dB] =      .00000
+SLL error[deg]=      .00000
+  dir_kx [deg]=   -11.00000
+  dir_ky [deg]=      .00000
+  dir_az [deg]=   -11.00000
+  dir_el [deg]=      .00000
+  dir_al [deg]=   -11.00000
+  dir_be [deg]=      .00000
+  dir_th [deg]=    11.00000
+  dir_ph [deg]=   180.00000
+--------------------------------------------------------------------------------
+--------------------------------------------------------------------------------
+Side Lobe Level
+comp=Hor/G_Hor
+SLL      [dB] =   -11.17781
+SLL error[dB] =      .00000
+SLL error[deg]=      .00000
+  dir_kx [deg]=     1.00000
+  dir_ky [deg]=   -11.00000
+  dir_az [deg]=     1.01872
+  dir_el [deg]=   -11.00000
+  dir_al [deg]=     1.00000
+  dir_be [deg]=   -11.20418
+  dir_th [deg]=    11.04649
+  dir_ph [deg]=   -84.77396
+--------------------------------------------------------------------------------
+--------------------------------------------------------------------------------
+Side Lobe Level
+comp=Ver/G_Ver
+SLL      [dB] =   -11.75215
+SLL error[dB] =      .00000
+SLL error[deg]=      .00000
+  dir_kx [deg]=     1.00000
+  dir_ky [deg]=   -11.00000
+  dir_az [deg]=     1.01872
+  dir_el [deg]=   -11.00000
+  dir_al [deg]=     1.00000
+  dir_be [deg]=   -11.20418
+  dir_th [deg]=    11.04649
+  dir_ph [deg]=   -84.77396
+--------------------------------------------------------------------------------
+--------------------------------------------------------------------------------
+Side Lobe Level
+comp=Tot=H+V/G_Tot
+SLL      [dB] =   -11.46462
+SLL error[dB] =      .00000
+SLL error[deg]=      .00000
+  dir_kx [deg]=     1.00000
+  dir_ky [deg]=   -11.00000
+  dir_az [deg]=     1.01872
+  dir_el [deg]=   -11.00000
+  dir_al [deg]=     1.00000
+  dir_be [deg]=   -11.20418
+  dir_th [deg]=    11.04649
+  dir_ph [deg]=   -84.77396
+--------------------------------------------------------------------------------
+====================================================================================================
+Save_FF_2comp_Asc22
+file_name= D:\TEST\FF_DFT\P_Temp_01_01_P2.phv
+ifbp_proc (0=PNFM, 1=CNFM, 2=SNFM) =  0
+iFF_FFT_coord = (0=kx-ky, 1=Az-El, 2=Al-Be, 3=Th-Ph) =  0
+iFF_FFT_k_unit= (0:[deg], 1:[rad], 2:[/k0]) =  0
+iFF_DFT_coord     =  0
+iFF_DFT_coord_unit=  0
+iMain_Plane_Cut_On =  0
+iSatCom_Spec_On =  0
+FF Limit Region
+  x1=   -89.00000  x2=    89.00000
+  y1=   -89.00000  y2=    89.00000
+Data File Format =  1
+====================================================================================================
+fwrite_xy_limit_ff_cmat3 : File Unit=  2
+ixd=  179, iyd=  179
+X Range :  -.890000E+002 ~   .890000E+002
+Y Range :  -.890000E+002 ~   .890000E+002
+ 
+Saving X Range :  -.890000E+002 ~   .890000E+002
+Saving Y Range :  -.890000E+002 ~   .890000E+002
+ 
+Saving X Range Index :         1       179       179
+Saving Y Range Index :         1       179       179
+c_form=(7E17.8E3)
+----------------------------------------------------------------------------------------------------
+PWSxy_coord_Eae_2d : start
+ icoord=          0
+ ikx_dim=        179, iky_dim=        179
+PWSxy_coord_Eae_2d : end
+----------------------------------------------------------------------------------------------------
+ff_comp1 : Max=     8.14388     91     90
+ff_comp2 : Max=     8.43865     91     90
+ Component transformation finished
+----------------------------------------------------------------------------------------------------
+cal_fix_gain : start
+ ig=          3
+ ikx_max=         91, iky_max=         90
+ gain1_dB=       8.143875728991699, gain2_dB=       8.438648029556195
+ dir_kx=       1.000000000054047, dir_ky=  0.000000000000000E+000
+ dir_al=       1.000000000054047, dir_be=  0.000000000000000E+000
+ dir_az=       1.000000000108094, dir_el=  0.000000000000000E+000
+ dir_th=       1.000000000107890, dir_ph=  0.000000000000000E+000
+ ig=          2
+ ikx_max=         91, iky_max=         90
+ gain1_dB=       8.143875728991699, gain2_dB=       8.438648029556195
+ dir_kx=       1.000000000054047, dir_ky=  0.000000000000000E+000
+ dir_al=       1.000000000054047, dir_be=  0.000000000000000E+000
+ dir_az=       1.000000000108094, dir_el=  0.000000000000000E+000
+ dir_th=       1.000000000107890, dir_ph=  0.000000000000000E+000
+ ig=          1
+ ikx_max=         91, iky_max=         90
+ gain1_dB=       8.143875728991699, gain2_dB=       8.438648029556195
+ dir_kx=       1.000000000054047, dir_ky=  0.000000000000000E+000
+ dir_al=       1.000000000054047, dir_be=  0.000000000000000E+000
+ dir_az=       1.000000000108094, dir_el=  0.000000000000000E+000
+ dir_th=       1.000000000107890, dir_ph=  0.000000000000000E+000
+ 
+Axial Ratio
+ ig=          1
+ Exl =        8.143875728991699      177.685572876012200
+ Eyr =        8.438648029556195       85.370464896909990
+ AR1=      13.502252558327780, AR2=  7.120092334791109E-001
+ AR1-AR2=      12.790243324848670, AR1+AR2=      14.214261791806890
+ dif_phs[deg] (Eyr/Exl) =      -92.315107979102240
+ AR_dB =  -4.584550313210118E-001
+ Tilt_ang[deg] =      -65.019872949027760
+ ig=          2
+ Exl =        8.143875728991699      177.685572876012200
+ Eyr =        8.438648029556195       85.370464896909990
+ AR1=      13.502252558327780, AR2=  7.120092334791109E-001
+ AR1-AR2=      12.790243324848670, AR1+AR2=      14.214261791806890
+ dif_phs[deg] (Eyr/Exl) =      -92.315107979102240
+ AR_dB =  -4.584550313210118E-001
+ Tilt_ang[deg] =      -65.019872949027760
+ ig=          3
+ Exl =        8.143875728991699      177.685572876012200
+ Eyr =        8.438648029556195       85.370464896909990
+ AR1=      13.502252558327780, AR2=  7.120092334791109E-001
+ AR1-AR2=      12.790243324848670, AR1+AR2=      14.214261791806890
+ dif_phs[deg] (Eyr/Exl) =      -92.315107979102240
+ AR_dB =  -4.584550313210118E-001
+ Tilt_ang[deg] =      -65.019872949027760
+----------------------------------------------------------------------------------------------------
+====================================================================================================
+PNF_find_Gain : start
+icoord=  0
+isel_comp=  2, isel_mc=  3
+Error Limit : [dB]=      .00010, [deg]=      .00010
+ gain_loop_limit_no=      20.000000
+--------------------------------------------------------------------------------
+Gain
+Tot=Az+El [dBi] =    11.30406
+Az [dBi] =     8.14388
+El [dBi] =     8.43865
+Gain error[dB]  =      .01000
+Gain error[deg] =      .01000
+dir_kx [deg]=     1.00000
+dir_ky [deg]=      .00000
+dir_az [deg]=     1.00000
+dir_el [deg]=      .00000
+dir_al [deg]=     1.00000
+dir_be [deg]=      .00000
+dir_th [deg]=     1.00000
+dir_ph [deg]=      .00000
+AR     [dB] =     -.45846
+Tilt   [deg]=   -65.01987
+--------------------------------------------------------------------------------
+Old Gain[dB]=       11.3040622717, ckx[deg]=        1.0000000001, cky[deg]=         .0000000000
+New Gain[dB]=       11.3734230389, ckx[deg]=         .5000000000, cky[deg]=         .5000000001, dif_dB =         .0693607673, Angle Step[deg]=        1.0000000000
+ Gain.dB_err=  1.000000000000000E-002, Gain.deg_err=  1.000000000000000E-002
+ ckx_step=  5.000000000000000E-001, iloop_c=          1
+Old Gain[dB]=       11.3734230389, ckx[deg]=         .5000000000, cky[deg]=         .5000000001
+New Gain[dB]=       11.3575987552, ckx[deg]=         .7500000000, cky[deg]=         .2500000001, dif_dB =        -.0158242837, Angle Step[deg]=         .5000000000
+ Gain.dB_err=  1.000000000000000E-002, Gain.deg_err=  1.000000000000000E-002
+ ckx_step=  2.500000000000000E-001, iloop_c=          2
+Old Gain[dB]=       11.3734230389, ckx[deg]=         .5000000000, cky[deg]=         .5000000001
+New Gain[dB]=       11.3702207197, ckx[deg]=         .6250000000, cky[deg]=         .3750000001, dif_dB =        -.0032023192, Angle Step[deg]=         .2500000000
+ Gain.dB_err=  1.000000000000000E-002, Gain.deg_err=  1.000000000000000E-002
+ ckx_step=  1.250000000000000E-001, iloop_c=          3
+Old Gain[dB]=       11.3734230389, ckx[deg]=         .5000000000, cky[deg]=         .5000000001
+New Gain[dB]=       11.3730009946, ckx[deg]=         .5625000000, cky[deg]=         .4375000001, dif_dB =        -.0004220443, Angle Step[deg]=         .1250000000
+ Gain.dB_err=  1.000000000000000E-002, Gain.deg_err=  1.000000000000000E-002
+ ckx_step=  6.250000000000000E-002, iloop_c=          4
+Old Gain[dB]=       11.3734230389, ckx[deg]=         .5000000000, cky[deg]=         .5000000001
+New Gain[dB]=       11.3735071451, ckx[deg]=         .5312500000, cky[deg]=         .4687500002, dif_dB =         .0000841062, Angle Step[deg]=         .0625000000
+ Gain.dB_err=  1.000000000000000E-002, Gain.deg_err=  1.000000000000000E-002
+ ckx_step=  3.125000000000000E-002, iloop_c=          5
+Old Gain[dB]=       11.3735071451, ckx[deg]=         .5312500000, cky[deg]=         .4687500002
+New Gain[dB]=       11.3736721783, ckx[deg]=         .5468750000, cky[deg]=         .4843750002, dif_dB =         .0001650332, Angle Step[deg]=         .0312500000
+ Gain.dB_err=  1.000000000000000E-002, Gain.deg_err=  1.000000000000000E-002
+ ckx_step=  1.562500000000000E-002, iloop_c=          6
+Old Gain[dB]=       11.3736721783, ckx[deg]=         .5468750000, cky[deg]=         .4843750002
+New Gain[dB]=       11.3737039549, ckx[deg]=         .5390625000, cky[deg]=         .4921875001, dif_dB =         .0000317766, Angle Step[deg]=         .0156250000
+ Gain.dB_err=  1.000000000000000E-002, Gain.deg_err=  1.000000000000000E-002
+ ckx_step=  7.812500000000000E-003, iloop_c=          7
+Old Gain[dB]=       11.3737039549, ckx[deg]=         .5390625000, cky[deg]=         .4921875001
+New Gain[dB]=       11.3737085552, ckx[deg]=         .5429687500, cky[deg]=         .4960937502, dif_dB =         .0000046004, Angle Step[deg]=         .0078125000
+ Gain.dB_err=  1.000000000000000E-002, Gain.deg_err=  1.000000000000000E-002
+ Exl =        8.202066313190958       30.776533724038690
+ Eyr =        8.518971031213994      -61.199763224487140
+ AR1=      13.720528982587660, AR2=  6.884480971755688E-001
+ AR1-AR2=      13.032080885412090, AR1+AR2=      14.408977079763220
+ dif_phs[deg] (Eyr/Exl) =      -91.976296948525810
+ AR_dB =  -4.361938371307691E-001
+ Tilt_ang[deg] =      -68.309849374716010
+--------------------------------------------------------------------------------
+Gain
+Tot=Az+El [dBi] =    11.37371
+Az [dBi] =     8.20207
+El [dBi] =     8.51897
+Gain error[dB]  =      .01000
+Gain error[deg] =      .01000
+dir_kx [deg]=      .54297
+dir_ky [deg]=      .49609
+dir_az [deg]=      .54299
+dir_el [deg]=      .49609
+dir_al [deg]=      .54297
+dir_be [deg]=      .49616
+dir_th [deg]=      .73549
+dir_ph [deg]=    42.41705
+AR     [dB] =     -.43619
+Tilt   [deg]=   -68.30985
+--------------------------------------------------------------------------------
+PNF_find_Gain : end
+====================================================================================================
+====================================================================================================
+PNF_find_Gain : start
+icoord=  0
+isel_comp=  2, isel_mc=  1
+Error Limit : [dB]=      .00010, [deg]=      .00010
+ gain_loop_limit_no=      20.000000
+--------------------------------------------------------------------------------
+Gain
+Tot=Az+El [dBi] =    11.37371
+Az [dBi] =     8.20207
+El [dBi] =     8.51897
+Gain error[dB]  =      .01000
+Gain error[deg] =      .01000
+dir_kx [deg]=      .54297
+dir_ky [deg]=      .49609
+dir_az [deg]=      .54299
+dir_el [deg]=      .49609
+dir_al [deg]=      .54297
+dir_be [deg]=      .49616
+dir_th [deg]=      .73549
+dir_ph [deg]=    42.41705
+AR     [dB] =     -.43619
+Tilt   [deg]=   -68.30985
+--------------------------------------------------------------------------------
+Old Gain[dB]=        8.2020663132, ckx[deg]=         .5429687500, cky[deg]=         .4960937502
+New Gain[dB]=        8.1382035391, ckx[deg]=        1.0429687501, cky[deg]=        -.0039062500, dif_dB =        -.0638627741, Angle Step[deg]=        1.0000000000
+ Gain.dB_err=  1.000000000000000E-002, Gain.deg_err=  1.000000000000000E-002
+ ckx_step=  5.000000000000000E-001, iloop_c=          1
+Old Gain[dB]=        8.2020663132, ckx[deg]=         .5429687500, cky[deg]=         .4960937502
+New Gain[dB]=        8.1887193882, ckx[deg]=         .2929687500, cky[deg]=         .2460937501, dif_dB =        -.0133469250, Angle Step[deg]=         .5000000000
+ Gain.dB_err=  1.000000000000000E-002, Gain.deg_err=  1.000000000000000E-002
+ ckx_step=  2.500000000000000E-001, iloop_c=          2
+Old Gain[dB]=        8.2020663132, ckx[deg]=         .5429687500, cky[deg]=         .4960937502
+New Gain[dB]=        8.2019620021, ckx[deg]=         .4179687500, cky[deg]=         .3710937501, dif_dB =        -.0001043111, Angle Step[deg]=         .2500000000
+ Gain.dB_err=  1.000000000000000E-002, Gain.deg_err=  1.000000000000000E-002
+ ckx_step=  1.250000000000000E-001, iloop_c=          3
+Old Gain[dB]=        8.2020663132, ckx[deg]=         .5429687500, cky[deg]=         .4960937502
+New Gain[dB]=        8.2036477272, ckx[deg]=         .4804687500, cky[deg]=         .4335937501, dif_dB =         .0015814140, Angle Step[deg]=         .1250000000
+ Gain.dB_err=  1.000000000000000E-002, Gain.deg_err=  1.000000000000000E-002
+ ckx_step=  6.250000000000000E-002, iloop_c=          4
+Old Gain[dB]=        8.2036477272, ckx[deg]=         .4804687500, cky[deg]=         .4335937501
+New Gain[dB]=        8.2035370453, ckx[deg]=         .4492187500, cky[deg]=         .4648437501, dif_dB =        -.0001106819, Angle Step[deg]=         .0625000000
+ Gain.dB_err=  1.000000000000000E-002, Gain.deg_err=  1.000000000000000E-002
+ ckx_step=  3.125000000000000E-002, iloop_c=          5
+Old Gain[dB]=        8.2036477272, ckx[deg]=         .4804687500, cky[deg]=         .4335937501
+New Gain[dB]=        8.2036559912, ckx[deg]=         .4648437500, cky[deg]=         .4492187501, dif_dB =         .0000082639, Angle Step[deg]=         .0312500000
+ Gain.dB_err=  1.000000000000000E-002, Gain.deg_err=  1.000000000000000E-002
+ ckx_step=  1.562500000000000E-002, iloop_c=          6
+Old Gain[dB]=        8.2036559912, ckx[deg]=         .4648437500, cky[deg]=         .4492187501
+New Gain[dB]=        8.2036677508, ckx[deg]=         .4726562500, cky[deg]=         .4414062501, dif_dB =         .0000117597, Angle Step[deg]=         .0156250000
+ Gain.dB_err=  1.000000000000000E-002, Gain.deg_err=  1.000000000000000E-002
+ ckx_step=  7.812500000000000E-003, iloop_c=          7
+Old Gain[dB]=        8.2036677508, ckx[deg]=         .4726562500, cky[deg]=         .4414062501
+New Gain[dB]=        8.2036658451, ckx[deg]=         .4687500000, cky[deg]=         .4453125001, dif_dB =        -.0000019058, Angle Step[deg]=         .0078125000
+ Gain.dB_err=  1.000000000000000E-002, Gain.deg_err=  1.000000000000000E-002
+ Exl =        8.203667750835201       30.782437866395060
+ Eyr =        8.514009655287948      -61.236103489637100
+ AR1=      13.714848529786150, AR2=  6.877387682309682E-001
+ AR1-AR2=      13.027109761555190, AR1+AR2=      14.402587298017120
+ dif_phs[deg] (Eyr/Exl) =      -92.018541356032160
+ AR_dB =  -4.359244392073424E-001
+ Tilt_ang[deg] =      -67.707560185881690
+--------------------------------------------------------------------------------
+Gain
+Tot=Az+El [dBi] =    11.37371
+Az [dBi] =     8.20367
+El [dBi] =     8.51401
+Gain error[dB]  =      .01000
+Gain error[deg] =      .01000
+dir_kx [deg]=      .47266
+dir_ky [deg]=      .44141
+dir_az [deg]=      .47267
+dir_el [deg]=      .44141
+dir_al [deg]=      .47266
+dir_be [deg]=      .44145
+dir_th [deg]=      .64672
+dir_ph [deg]=    43.04197
+AR     [dB] =     -.43592
+Tilt   [deg]=   -67.70756
+--------------------------------------------------------------------------------
+PNF_find_Gain : end
+====================================================================================================
+====================================================================================================
+PNF_find_Gain : start
+icoord=  0
+isel_comp=  2, isel_mc=  2
+Error Limit : [dB]=      .00010, [deg]=      .00010
+ gain_loop_limit_no=      20.000000
+--------------------------------------------------------------------------------
+Gain
+Tot=Az+El [dBi] =    11.37371
+Az [dBi] =     8.20207
+El [dBi] =     8.51897
+Gain error[dB]  =      .01000
+Gain error[deg] =      .01000
+dir_kx [deg]=      .54297
+dir_ky [deg]=      .49609
+dir_az [deg]=      .54299
+dir_el [deg]=      .49609
+dir_al [deg]=      .54297
+dir_be [deg]=      .49616
+dir_th [deg]=      .73549
+dir_ph [deg]=    42.41705
+AR     [dB] =     -.43619
+Tilt   [deg]=   -68.30985
+--------------------------------------------------------------------------------
+Old Gain[dB]=        8.5189710312, ckx[deg]=         .5429687500, cky[deg]=         .4960937502
+New Gain[dB]=        8.4353132132, ckx[deg]=         .0429687500, cky[deg]=         .9960937503, dif_dB =        -.0836578180, Angle Step[deg]=        1.0000000000
+ Gain.dB_err=  1.000000000000000E-002, Gain.deg_err=  1.000000000000000E-002
+ ckx_step=  5.000000000000000E-001, iloop_c=          1
+Old Gain[dB]=        8.5189710312, ckx[deg]=         .5429687500, cky[deg]=         .4960937502
+New Gain[dB]=        8.4987376166, ckx[deg]=         .2929687500, cky[deg]=         .7460937502, dif_dB =        -.0202334146, Angle Step[deg]=         .5000000000
+ Gain.dB_err=  1.000000000000000E-002, Gain.deg_err=  1.000000000000000E-002
+ ckx_step=  2.500000000000000E-001, iloop_c=          2
+Old Gain[dB]=        8.5189710312, ckx[deg]=         .5429687500, cky[deg]=         .4960937502
+New Gain[dB]=        8.5165797293, ckx[deg]=         .6679687500, cky[deg]=         .6210937502, dif_dB =        -.0023913019, Angle Step[deg]=         .2500000000
+ Gain.dB_err=  1.000000000000000E-002, Gain.deg_err=  1.000000000000000E-002
+ ckx_step=  1.250000000000000E-001, iloop_c=          3
+Old Gain[dB]=        8.5189710312, ckx[deg]=         .5429687500, cky[deg]=         .4960937502
+New Gain[dB]=        8.5198258684, ckx[deg]=         .6054687500, cky[deg]=         .5585937502, dif_dB =         .0008548372, Angle Step[deg]=         .1250000000
+ Gain.dB_err=  1.000000000000000E-002, Gain.deg_err=  1.000000000000000E-002
+ ckx_step=  6.250000000000000E-002, iloop_c=          4
+Old Gain[dB]=        8.5198258684, ckx[deg]=         .6054687500, cky[deg]=         .5585937502
+New Gain[dB]=        8.5199107659, ckx[deg]=         .5742187500, cky[deg]=         .5273437501, dif_dB =         .0000848975, Angle Step[deg]=         .0625000000
+ Gain.dB_err=  1.000000000000000E-002, Gain.deg_err=  1.000000000000000E-002
+ ckx_step=  3.125000000000000E-002, iloop_c=          5
+Old Gain[dB]=        8.5199107659, ckx[deg]=         .5742187500, cky[deg]=         .5273437501
+New Gain[dB]=        8.5199964323, ckx[deg]=         .5898437500, cky[deg]=         .5429687502, dif_dB =         .0000856664, Angle Step[deg]=         .0312500000
+ Gain.dB_err=  1.000000000000000E-002, Gain.deg_err=  1.000000000000000E-002
+ ckx_step=  1.562500000000000E-002, iloop_c=          6
+Old Gain[dB]=        8.5199964323, ckx[deg]=         .5898437500, cky[deg]=         .5429687502
+New Gain[dB]=        8.5200369278, ckx[deg]=         .5820312500, cky[deg]=         .5507812501, dif_dB =         .0000404955, Angle Step[deg]=         .0156250000
+ Gain.dB_err=  1.000000000000000E-002, Gain.deg_err=  1.000000000000000E-002
+ ckx_step=  7.812500000000000E-003, iloop_c=          7
+Old Gain[dB]=        8.5200369278, ckx[deg]=         .5820312500, cky[deg]=         .5507812501
+New Gain[dB]=        8.5200415013, ckx[deg]=         .5781250000, cky[deg]=         .5546875001, dif_dB =         .0000045735, Angle Step[deg]=         .0078125000
+ Gain.dB_err=  1.000000000000000E-002, Gain.deg_err=  1.000000000000000E-002
+ Exl =        8.198626670714829       30.705557483317450
+ Eyr =        8.520041501252710      -61.227502643696260
+ AR1=      13.717048661109760, AR2=  6.864485153800302E-001
+ AR1-AR2=      13.030600145729730, AR1+AR2=      14.403497176489790
+ dif_phs[deg] (Eyr/Exl) =      -91.933060127013700
+ AR_dB =  -4.350353350104387E-001
+ Tilt_ang[deg] =      -68.827616093705250
+--------------------------------------------------------------------------------
+Gain
+Tot=Az+El [dBi] =    11.37371
+Az [dBi] =     8.19863
+El [dBi] =     8.52004
+Gain error[dB]  =      .01000
+Gain error[deg] =      .01000
+dir_kx [deg]=      .57813
+dir_ky [deg]=      .55469
+dir_az [deg]=      .57815
+dir_el [deg]=      .55469
+dir_al [deg]=      .57813
+dir_be [deg]=      .55477
+dir_th [deg]=      .80120
+dir_ph [deg]=    43.81478
+AR     [dB] =     -.43504
+Tilt   [deg]=   -68.82762
+--------------------------------------------------------------------------------
+PNF_find_Gain : end
+====================================================================================================
+====================================================================================================
+PNF_find_BW : start
+icoord=  0
+isel_comp=  2, isel_mc=  3
+Error Limit : [dB]=      .00010, [deg]=      .00010
+BW.comp=Tot=Az+El
+Gain [dB]=    11.37371, Az[deg]=      .54299, El[deg]=      .49609
+Target [dB]=     8.37371
+Angle Step Limit[deg]=      .00010
+PNF_find_BW : end
+====================================================================================================
+====================================================================================================
+PNF_find_BW : start
+icoord=  0
+isel_comp=  2, isel_mc=  1
+Error Limit : [dB]=      .00010, [deg]=      .00010
+BW.comp=Az
+Gain1 [dB]=     8.20367, Az[deg]=      .47267, El[deg]=      .44141
+Target [dB]=     5.20367
+Angle Step Limit[deg]=      .00010
+PNF_find_BW : end
+====================================================================================================
+====================================================================================================
+PNF_find_BW : start
+icoord=  0
+isel_comp=  2, isel_mc=  2
+Error Limit : [dB]=      .00010, [deg]=      .00010
+BW.comp=El
+Gain2 [dB]=     8.52004, Az[deg]=      .57815, El[deg]=      .55469
+Target [dB]=     5.52004
+Angle Step Limit[deg]=      .00010
+PNF_find_BW : end
+====================================================================================================
+--------------------------------------------------------------------------------
+Beamwidth
+Az
+BW Level[dB] =    -3.00000
+BW error[dB] =      .01000
+BW error[deg]=      .01000
+     kx [deg]=     7.67969
+     kx1[deg]=    -3.18359
+     kx2[deg]=     4.49609
+     ky [deg]=     7.34375
+     ky1[deg]=    -3.19141
+     ky2[deg]=     4.15234
+     az [deg]=     7.67992
+     az1[deg]=    -3.18369
+     az2[deg]=     4.49623
+     el [deg]=     7.34375
+     el1[deg]=    -3.19141
+     el2[deg]=     4.15234
+     al [deg]=     7.67969
+     al1[deg]=    -3.18359
+     al2[deg]=     4.49609
+     be [deg]=     7.36009
+     be1[deg]=    -3.19657
+     be2[deg]=     4.16352
+--------------------------------------------------------------------------------
+--------------------------------------------------------------------------------
+Beamwidth
+El
+BW Level[dB] =    -3.00000
+BW error[dB] =      .01000
+BW error[deg]=      .01000
+     kx [deg]=     7.00000
+     kx1[deg]=    -2.94531
+     kx2[deg]=     4.05469
+     ky [deg]=     7.30469
+     ky1[deg]=    -3.07813
+     ky2[deg]=     4.22656
+     az [deg]=     7.00033
+     az1[deg]=    -2.94545
+     az2[deg]=     4.05488
+     el [deg]=     7.30469
+     el1[deg]=    -3.07813
+     el2[deg]=     4.22656
+     al [deg]=     7.00000
+     al1[deg]=    -2.94531
+     al2[deg]=     4.05469
+     be [deg]=     7.32136
+     be1[deg]=    -3.08288
+     be2[deg]=     4.23848
+--------------------------------------------------------------------------------
+--------------------------------------------------------------------------------
+Beamwidth
+Tot=Az+El
+BW Level[dB] =    -3.00000
+BW error[dB] =      .01000
+BW error[deg]=      .01000
+     kx [deg]=     7.32813
+     kx1[deg]=    -3.05859
+     kx2[deg]=     4.26953
+     ky [deg]=     7.32813
+     ky1[deg]=    -3.13672
+     ky2[deg]=     4.19141
+     az [deg]=     7.32840
+     az1[deg]=    -3.05871
+     az2[deg]=     4.26969
+     el [deg]=     7.32813
+     el1[deg]=    -3.13672
+     el2[deg]=     4.19141
+     al [deg]=     7.32813
+     al1[deg]=    -3.05859
+     al2[deg]=     4.26953
+     be [deg]=     7.34468
+     be1[deg]=    -3.14170
+     be2[deg]=     4.20298
+--------------------------------------------------------------------------------
+--------------------------------------------------------------------------------
+Side Lobe Level
+comp=Az/G_Az
+SLL      [dB] =    -9.93524
+SLL error[dB] =      .00000
+SLL error[deg]=      .00000
+  dir_kx [deg]=   -11.00000
+  dir_ky [deg]=      .00000
+  dir_az [deg]=   -11.00000
+  dir_el [deg]=      .00000
+  dir_al [deg]=   -11.00000
+  dir_be [deg]=      .00000
+  dir_th [deg]=    11.00000
+  dir_ph [deg]=   180.00000
+--------------------------------------------------------------------------------
+--------------------------------------------------------------------------------
+Side Lobe Level
+comp=El/G_El
+SLL      [dB] =    -9.11724
+SLL error[dB] =      .00000
+SLL error[deg]=      .00000
+  dir_kx [deg]=   -10.00000
+  dir_ky [deg]=    -1.00000
+  dir_az [deg]=   -10.00154
+  dir_el [deg]=    -1.00000
+  dir_al [deg]=   -10.00000
+  dir_be [deg]=      .00000
+  dir_th [deg]=    10.05090
+  dir_ph [deg]=  -174.26079
+--------------------------------------------------------------------------------
+--------------------------------------------------------------------------------
+Side Lobe Level
+comp=Tot=Az+El/G_Tot
+SLL      [dB] =    -9.55424
+SLL error[dB] =      .00000
+SLL error[deg]=      .00000
+  dir_kx [deg]=   -11.00000
+  dir_ky [deg]=      .00000
+  dir_az [deg]=   -11.00000
+  dir_el [deg]=      .00000
+  dir_al [deg]=   -11.00000
+  dir_be [deg]=      .00000
+  dir_th [deg]=    11.00000
+  dir_ph [deg]=   180.00000
+--------------------------------------------------------------------------------
+--------------------------------------------------------------------------------
+Side Lobe Level
+comp=Az/G_Az
+SLL      [dB] =    -9.93524
+SLL error[dB] =      .00000
+SLL error[deg]=      .00000
+  dir_kx [deg]=   -11.00000
+  dir_ky [deg]=      .00000
+  dir_az [deg]=   -11.00000
+  dir_el [deg]=      .00000
+  dir_al [deg]=   -11.00000
+  dir_be [deg]=      .00000
+  dir_th [deg]=    11.00000
+  dir_ph [deg]=   180.00000
+--------------------------------------------------------------------------------
+--------------------------------------------------------------------------------
+Side Lobe Level
+comp=El/G_El
+SLL      [dB] =    -9.16895
+SLL error[dB] =      .00000
+SLL error[deg]=      .00000
+  dir_kx [deg]=   -10.00000
+  dir_ky [deg]=      .00000
+  dir_az [deg]=   -10.00000
+  dir_el [deg]=      .00000
+  dir_al [deg]=   -10.00000
+  dir_be [deg]=      .00000
+  dir_th [deg]=    10.00000
+  dir_ph [deg]=   180.00000
+--------------------------------------------------------------------------------
+--------------------------------------------------------------------------------
+Side Lobe Level
+comp=Tot=Az+El/G_Tot
+SLL      [dB] =    -9.55424
+SLL error[dB] =      .00000
+SLL error[deg]=      .00000
+  dir_kx [deg]=   -11.00000
+  dir_ky [deg]=      .00000
+  dir_az [deg]=   -11.00000
+  dir_el [deg]=      .00000
+  dir_al [deg]=   -11.00000
+  dir_be [deg]=      .00000
+  dir_th [deg]=    11.00000
+  dir_ph [deg]=   180.00000
+--------------------------------------------------------------------------------
+--------------------------------------------------------------------------------
+Side Lobe Level
+comp=Az/G_Az
+SLL      [dB] =   -11.17898
+SLL error[dB] =      .00000
+SLL error[deg]=      .00000
+  dir_kx [deg]=     1.00000
+  dir_ky [deg]=   -11.00000
+  dir_az [deg]=     1.01872
+  dir_el [deg]=   -11.00000
+  dir_al [deg]=     1.00000
+  dir_be [deg]=   -11.20418
+  dir_th [deg]=    11.04649
+  dir_ph [deg]=   -84.77396
+--------------------------------------------------------------------------------
+--------------------------------------------------------------------------------
+Side Lobe Level
+comp=El/G_El
+SLL      [dB] =   -11.75091
+SLL error[dB] =      .00000
+SLL error[deg]=      .00000
+  dir_kx [deg]=     1.00000
+  dir_ky [deg]=   -11.00000
+  dir_az [deg]=     1.01872
+  dir_el [deg]=   -11.00000
+  dir_al [deg]=     1.00000
+  dir_be [deg]=   -11.20418
+  dir_th [deg]=    11.04649
+  dir_ph [deg]=   -84.77396
+--------------------------------------------------------------------------------
+--------------------------------------------------------------------------------
+Side Lobe Level
+comp=Tot=Az+El/G_Tot
+SLL      [dB] =   -11.46462
+SLL error[dB] =      .00000
+SLL error[deg]=      .00000
+  dir_kx [deg]=     1.00000
+  dir_ky [deg]=   -11.00000
+  dir_az [deg]=     1.01872
+  dir_el [deg]=   -11.00000
+  dir_al [deg]=     1.00000
+  dir_be [deg]=   -11.20418
+  dir_th [deg]=    11.04649
+  dir_ph [deg]=   -84.77396
+--------------------------------------------------------------------------------
+====================================================================================================
+Save_FF_2comp_Asc22
+file_name= D:\TEST\FF_DFT\P_Temp_01_01_P2.pae
+ifbp_proc (0=PNFM, 1=CNFM, 2=SNFM) =  0
+iFF_FFT_coord = (0=kx-ky, 1=Az-El, 2=Al-Be, 3=Th-Ph) =  0
+iFF_FFT_k_unit= (0:[deg], 1:[rad], 2:[/k0]) =  0
+iFF_DFT_coord     =  0
+iFF_DFT_coord_unit=  0
+iMain_Plane_Cut_On =  0
+iSatCom_Spec_On =  0
+FF Limit Region
+  x1=   -89.00000  x2=    89.00000
+  y1=   -89.00000  y2=    89.00000
+Data File Format =  1
+====================================================================================================
+fwrite_xy_limit_ff_cmat3 : File Unit=  2
+ixd=  179, iyd=  179
+X Range :  -.890000E+002 ~   .890000E+002
+Y Range :  -.890000E+002 ~   .890000E+002
+ 
+Saving X Range :  -.890000E+002 ~   .890000E+002
+Saving Y Range :  -.890000E+002 ~   .890000E+002
+ 
+Saving X Range Index :         1       179       179
+Saving Y Range Index :         1       179       179
+c_form=(7E17.8E3)
+----------------------------------------------------------------------------------------------------
+PWSxy_coord_Eab_2d : start
+ icoord=          0
+ ikx_dim=        179, iky_dim=        179
+ff_comp1 : Max=     8.14388     91     90
+ff_comp2 : Max=     8.43865     91     90
+ Component transformation finished
+----------------------------------------------------------------------------------------------------
+cal_fix_gain : start
+ ig=          3
+ ikx_max=         91, iky_max=         90
+ gain1_dB=       8.143875728991699, gain2_dB=       8.438648029556195
+ dir_kx=       1.000000000054047, dir_ky=  0.000000000000000E+000
+ dir_al=       1.000000000054047, dir_be=  0.000000000000000E+000
+ dir_az=       1.000000000108094, dir_el=  0.000000000000000E+000
+ dir_th=       1.000000000107890, dir_ph=  0.000000000000000E+000
+ ig=          2
+ ikx_max=         91, iky_max=         90
+ gain1_dB=       8.143875728991699, gain2_dB=       8.438648029556195
+ dir_kx=       1.000000000054047, dir_ky=  0.000000000000000E+000
+ dir_al=       1.000000000054047, dir_be=  0.000000000000000E+000
+ dir_az=       1.000000000108094, dir_el=  0.000000000000000E+000
+ dir_th=       1.000000000107890, dir_ph=  0.000000000000000E+000
+ ig=          1
+ ikx_max=         91, iky_max=         90
+ gain1_dB=       8.143875728991699, gain2_dB=       8.438648029556195
+ dir_kx=       1.000000000054047, dir_ky=  0.000000000000000E+000
+ dir_al=       1.000000000054047, dir_be=  0.000000000000000E+000
+ dir_az=       1.000000000108094, dir_el=  0.000000000000000E+000
+ dir_th=       1.000000000107890, dir_ph=  0.000000000000000E+000
+ 
+Axial Ratio
+ ig=          1
+ Exl =        8.143875728991699      177.685572876012200
+ Eyr =        8.438648029556195       85.370464896909990
+ AR1=      13.502252558327780, AR2=  7.120092334791109E-001
+ AR1-AR2=      12.790243324848670, AR1+AR2=      14.214261791806890
+ dif_phs[deg] (Eyr/Exl) =      -92.315107979102240
+ AR_dB =  -4.584550313210118E-001
+ Tilt_ang[deg] =      -65.019872949027760
+ ig=          2
+ Exl =        8.143875728991699      177.685572876012200
+ Eyr =        8.438648029556195       85.370464896909990
+ AR1=      13.502252558327780, AR2=  7.120092334791109E-001
+ AR1-AR2=      12.790243324848670, AR1+AR2=      14.214261791806890
+ dif_phs[deg] (Eyr/Exl) =      -92.315107979102240
+ AR_dB =  -4.584550313210118E-001
+ Tilt_ang[deg] =      -65.019872949027760
+ ig=          3
+ Exl =        8.143875728991699      177.685572876012200
+ Eyr =        8.438648029556195       85.370464896909990
+ AR1=      13.502252558327780, AR2=  7.120092334791109E-001
+ AR1-AR2=      12.790243324848670, AR1+AR2=      14.214261791806890
+ dif_phs[deg] (Eyr/Exl) =      -92.315107979102240
+ AR_dB =  -4.584550313210118E-001
+ Tilt_ang[deg] =      -65.019872949027760
+----------------------------------------------------------------------------------------------------
+====================================================================================================
+PNF_find_Gain : start
+icoord=  0
+isel_comp=  3, isel_mc=  3
+Error Limit : [dB]=      .00010, [deg]=      .00010
+ gain_loop_limit_no=      20.000000
+--------------------------------------------------------------------------------
+Gain
+Tot=Al+Be [dBi] =    11.30406
+Al [dBi] =     8.14388
+Be [dBi] =     8.43865
+Gain error[dB]  =      .01000
+Gain error[deg] =      .01000
+dir_kx [deg]=     1.00000
+dir_ky [deg]=      .00000
+dir_az [deg]=     1.00000
+dir_el [deg]=      .00000
+dir_al [deg]=     1.00000
+dir_be [deg]=      .00000
+dir_th [deg]=     1.00000
+dir_ph [deg]=      .00000
+AR     [dB] =     -.45846
+Tilt   [deg]=   -65.01987
+--------------------------------------------------------------------------------
+Old Gain[dB]=       11.3040622717, ckx[deg]=        1.0000000001, cky[deg]=         .0000000000
+New Gain[dB]=       11.3734230389, ckx[deg]=         .5000000000, cky[deg]=         .5000000001, dif_dB =         .0693607673, Angle Step[deg]=        1.0000000000
+ Gain.dB_err=  1.000000000000000E-002, Gain.deg_err=  1.000000000000000E-002
+ ckx_step=  5.000000000000000E-001, iloop_c=          1
+Old Gain[dB]=       11.3734230389, ckx[deg]=         .5000000000, cky[deg]=         .5000000001
+New Gain[dB]=       11.3575987552, ckx[deg]=         .7500000000, cky[deg]=         .2500000001, dif_dB =        -.0158242837, Angle Step[deg]=         .5000000000
+ Gain.dB_err=  1.000000000000000E-002, Gain.deg_err=  1.000000000000000E-002
+ ckx_step=  2.500000000000000E-001, iloop_c=          2
+Old Gain[dB]=       11.3734230389, ckx[deg]=         .5000000000, cky[deg]=         .5000000001
+New Gain[dB]=       11.3702207197, ckx[deg]=         .6250000000, cky[deg]=         .3750000001, dif_dB =        -.0032023192, Angle Step[deg]=         .2500000000
+ Gain.dB_err=  1.000000000000000E-002, Gain.deg_err=  1.000000000000000E-002
+ ckx_step=  1.250000000000000E-001, iloop_c=          3
+Old Gain[dB]=       11.3734230389, ckx[deg]=         .5000000000, cky[deg]=         .5000000001
+New Gain[dB]=       11.3730009946, ckx[deg]=         .5625000000, cky[deg]=         .4375000001, dif_dB =        -.0004220443, Angle Step[deg]=         .1250000000
+ Gain.dB_err=  1.000000000000000E-002, Gain.deg_err=  1.000000000000000E-002
+ ckx_step=  6.250000000000000E-002, iloop_c=          4
+Old Gain[dB]=       11.3734230389, ckx[deg]=         .5000000000, cky[deg]=         .5000000001
+New Gain[dB]=       11.3735071451, ckx[deg]=         .5312500000, cky[deg]=         .4687500002, dif_dB =         .0000841062, Angle Step[deg]=         .0625000000
+ Gain.dB_err=  1.000000000000000E-002, Gain.deg_err=  1.000000000000000E-002
+ ckx_step=  3.125000000000000E-002, iloop_c=          5
+Old Gain[dB]=       11.3735071451, ckx[deg]=         .5312500000, cky[deg]=         .4687500002
+New Gain[dB]=       11.3736721783, ckx[deg]=         .5468750000, cky[deg]=         .4843750002, dif_dB =         .0001650332, Angle Step[deg]=         .0312500000
+ Gain.dB_err=  1.000000000000000E-002, Gain.deg_err=  1.000000000000000E-002
+ ckx_step=  1.562500000000000E-002, iloop_c=          6
+Old Gain[dB]=       11.3736721783, ckx[deg]=         .5468750000, cky[deg]=         .4843750002
+New Gain[dB]=       11.3737039549, ckx[deg]=         .5390625000, cky[deg]=         .4921875001, dif_dB =         .0000317766, Angle Step[deg]=         .0156250000
+ Gain.dB_err=  1.000000000000000E-002, Gain.deg_err=  1.000000000000000E-002
+ ckx_step=  7.812500000000000E-003, iloop_c=          7
+Old Gain[dB]=       11.3737039549, ckx[deg]=         .5390625000, cky[deg]=         .4921875001
+New Gain[dB]=       11.3737085552, ckx[deg]=         .5429687500, cky[deg]=         .4960937502, dif_dB =         .0000046004, Angle Step[deg]=         .0078125000
+ Gain.dB_err=  1.000000000000000E-002, Gain.deg_err=  1.000000000000000E-002
+ Exl =        8.202091808284020       30.781407048977930
+ Eyr =        8.518947330109251      -61.195232816046190
+ AR1=      13.720528982587650, AR2=  6.884480971755654E-001
+ AR1-AR2=      13.032080885412090, AR1+AR2=      14.408977079763220
+ dif_phs[deg] (Eyr/Exl) =      -91.976639865024110
+ AR_dB =  -4.361938371307660E-001
+ Tilt_ang[deg] =      -68.305147838212460
+--------------------------------------------------------------------------------
+Gain
+Tot=Al+Be [dBi] =    11.37371
+Al [dBi] =     8.20209
+Be [dBi] =     8.51895
+Gain error[dB]  =      .01000
+Gain error[deg] =      .01000
+dir_kx [deg]=      .54297
+dir_ky [deg]=      .49609
+dir_az [deg]=      .54299
+dir_el [deg]=      .49609
+dir_al [deg]=      .54297
+dir_be [deg]=      .49616
+dir_th [deg]=      .73549
+dir_ph [deg]=    42.41705
+AR     [dB] =     -.43619
+Tilt   [deg]=   -68.30515
+--------------------------------------------------------------------------------
+PNF_find_Gain : end
+====================================================================================================
+====================================================================================================
+PNF_find_Gain : start
+icoord=  0
+isel_comp=  3, isel_mc=  1
+Error Limit : [dB]=      .00010, [deg]=      .00010
+ gain_loop_limit_no=      20.000000
+--------------------------------------------------------------------------------
+Gain
+Tot=Al+Be [dBi] =    11.37371
+Al [dBi] =     8.20209
+Be [dBi] =     8.51895
+Gain error[dB]  =      .01000
+Gain error[deg] =      .01000
+dir_kx [deg]=      .54297
+dir_ky [deg]=      .49609
+dir_az [deg]=      .54299
+dir_el [deg]=      .49609
+dir_al [deg]=      .54297
+dir_be [deg]=      .49616
+dir_th [deg]=      .73549
+dir_ph [deg]=    42.41705
+AR     [dB] =     -.43619
+Tilt   [deg]=   -68.30515
+--------------------------------------------------------------------------------
+Old Gain[dB]=        8.2020918083, ckx[deg]=         .5429687500, cky[deg]=         .4960937502
+New Gain[dB]=        8.1382030887, ckx[deg]=        1.0429687501, cky[deg]=        -.0039062500, dif_dB =        -.0638887196, Angle Step[deg]=        1.0000000000
+ Gain.dB_err=  1.000000000000000E-002, Gain.deg_err=  1.000000000000000E-002
+ ckx_step=  5.000000000000000E-001, iloop_c=          1
+Old Gain[dB]=        8.2020918083, ckx[deg]=         .5429687500, cky[deg]=         .4960937502
+New Gain[dB]=        8.1887268728, ckx[deg]=         .2929687500, cky[deg]=         .2460937501, dif_dB =        -.0133649354, Angle Step[deg]=         .5000000000
+ Gain.dB_err=  1.000000000000000E-002, Gain.deg_err=  1.000000000000000E-002
+ ckx_step=  2.500000000000000E-001, iloop_c=          2
+Old Gain[dB]=        8.2020918083, ckx[deg]=         .5429687500, cky[deg]=         .4960937502
+New Gain[dB]=        8.2019773778, ckx[deg]=         .4179687500, cky[deg]=         .3710937501, dif_dB =        -.0001144305, Angle Step[deg]=         .2500000000
+ Gain.dB_err=  1.000000000000000E-002, Gain.deg_err=  1.000000000000000E-002
+ ckx_step=  1.250000000000000E-001, iloop_c=          3
+Old Gain[dB]=        8.2020918083, ckx[deg]=         .5429687500, cky[deg]=         .4960937502
+New Gain[dB]=        8.2036679064, ckx[deg]=         .4804687500, cky[deg]=         .4335937501, dif_dB =         .0015760981, Angle Step[deg]=         .1250000000
+ Gain.dB_err=  1.000000000000000E-002, Gain.deg_err=  1.000000000000000E-002
+ ckx_step=  6.250000000000000E-002, iloop_c=          4
+Old Gain[dB]=        8.2036679064, ckx[deg]=         .4804687500, cky[deg]=         .4335937501
+New Gain[dB]=        8.2035570490, ckx[deg]=         .4492187500, cky[deg]=         .4648437501, dif_dB =        -.0001108574, Angle Step[deg]=         .0625000000
+ Gain.dB_err=  1.000000000000000E-002, Gain.deg_err=  1.000000000000000E-002
+ ckx_step=  3.125000000000000E-002, iloop_c=          5
+Old Gain[dB]=        8.2036679064, ckx[deg]=         .4804687500, cky[deg]=         .4335937501
+New Gain[dB]=        8.2036761062, ckx[deg]=         .4648437500, cky[deg]=         .4492187501, dif_dB =         .0000081998, Angle Step[deg]=         .0312500000
+ Gain.dB_err=  1.000000000000000E-002, Gain.deg_err=  1.000000000000000E-002
+ ckx_step=  1.562500000000000E-002, iloop_c=          6
+Old Gain[dB]=        8.2036761062, ckx[deg]=         .4648437500, cky[deg]=         .4492187501
+New Gain[dB]=        8.2036879039, ckx[deg]=         .4726562500, cky[deg]=         .4414062501, dif_dB =         .0000117977, Angle Step[deg]=         .0156250000
+ Gain.dB_err=  1.000000000000000E-002, Gain.deg_err=  1.000000000000000E-002
+ ckx_step=  7.812500000000000E-003, iloop_c=          7
+Old Gain[dB]=        8.2036879039, ckx[deg]=         .4726562500, cky[deg]=         .4414062501
+New Gain[dB]=        8.2036859806, ckx[deg]=         .4687500000, cky[deg]=         .4453125001, dif_dB =        -.0000019233, Angle Step[deg]=         .0078125000
+ Gain.dB_err=  1.000000000000000E-002, Gain.deg_err=  1.000000000000000E-002
+ Exl =        8.203687903878411       30.786209471466830
+ Eyr =        8.513990892023854      -61.232591979177260
+ AR1=      13.714848529786160, AR2=  6.877387682309656E-001
+ AR1-AR2=      13.027109761555190, AR1+AR2=      14.402587298017120
+ dif_phs[deg] (Eyr/Exl) =      -92.018801450644080
+ AR_dB =  -4.359244392073414E-001
+ Tilt_ang[deg] =      -67.703918691077430
+--------------------------------------------------------------------------------
+Gain
+Tot=Al+Be [dBi] =    11.37371
+Al [dBi] =     8.20369
+Be [dBi] =     8.51399
+Gain error[dB]  =      .01000
+Gain error[deg] =      .01000
+dir_kx [deg]=      .47266
+dir_ky [deg]=      .44141
+dir_az [deg]=      .47267
+dir_el [deg]=      .44141
+dir_al [deg]=      .47266
+dir_be [deg]=      .44145
+dir_th [deg]=      .64672
+dir_ph [deg]=    43.04197
+AR     [dB] =     -.43592
+Tilt   [deg]=   -67.70392
+--------------------------------------------------------------------------------
+PNF_find_Gain : end
+====================================================================================================
+====================================================================================================
+PNF_find_Gain : start
+icoord=  0
+isel_comp=  3, isel_mc=  2
+Error Limit : [dB]=      .00010, [deg]=      .00010
+ gain_loop_limit_no=      20.000000
+--------------------------------------------------------------------------------
+Gain
+Tot=Al+Be [dBi] =    11.37371
+Al [dBi] =     8.20209
+Be [dBi] =     8.51895
+Gain error[dB]  =      .01000
+Gain error[deg] =      .01000
+dir_kx [deg]=      .54297
+dir_ky [deg]=      .49609
+dir_az [deg]=      .54299
+dir_el [deg]=      .49609
+dir_al [deg]=      .54297
+dir_be [deg]=      .49616
+dir_th [deg]=      .73549
+dir_ph [deg]=    42.41705
+AR     [dB] =     -.43619
+Tilt   [deg]=   -68.30515
+--------------------------------------------------------------------------------
+Old Gain[dB]=        8.5189473301, ckx[deg]=         .5429687500, cky[deg]=         .4960937502
+New Gain[dB]=        8.4353100381, ckx[deg]=         .0429687500, cky[deg]=         .9960937503, dif_dB =        -.0836372920, Angle Step[deg]=        1.0000000000
+ Gain.dB_err=  1.000000000000000E-002, Gain.deg_err=  1.000000000000000E-002
+ ckx_step=  5.000000000000000E-001, iloop_c=          1
+Old Gain[dB]=        8.5189473301, ckx[deg]=         .5429687500, cky[deg]=         .4960937502
+New Gain[dB]=        8.4987200474, ckx[deg]=         .2929687500, cky[deg]=         .7460937502, dif_dB =        -.0202272827, Angle Step[deg]=         .5000000000
+ Gain.dB_err=  1.000000000000000E-002, Gain.deg_err=  1.000000000000000E-002
+ ckx_step=  2.500000000000000E-001, iloop_c=          2
+Old Gain[dB]=        8.5189473301, ckx[deg]=         .5429687500, cky[deg]=         .4960937502
+New Gain[dB]=        8.5165449423, ckx[deg]=         .6679687500, cky[deg]=         .6210937502, dif_dB =        -.0024023878, Angle Step[deg]=         .2500000000
+ Gain.dB_err=  1.000000000000000E-002, Gain.deg_err=  1.000000000000000E-002
+ ckx_step=  1.250000000000000E-001, iloop_c=          3
+Old Gain[dB]=        8.5189473301, ckx[deg]=         .5429687500, cky[deg]=         .4960937502
+New Gain[dB]=        8.5197968239, ckx[deg]=         .6054687500, cky[deg]=         .5585937502, dif_dB =         .0008494937, Angle Step[deg]=         .1250000000
+ Gain.dB_err=  1.000000000000000E-002, Gain.deg_err=  1.000000000000000E-002
+ ckx_step=  6.250000000000000E-002, iloop_c=          4
+Old Gain[dB]=        8.5197968239, ckx[deg]=         .6054687500, cky[deg]=         .5585937502
+New Gain[dB]=        8.5198844447, ckx[deg]=         .5742187500, cky[deg]=         .5273437501, dif_dB =         .0000876209, Angle Step[deg]=         .0625000000
+ Gain.dB_err=  1.000000000000000E-002, Gain.deg_err=  1.000000000000000E-002
+ ckx_step=  3.125000000000000E-002, iloop_c=          5
+Old Gain[dB]=        8.5198844447, ckx[deg]=         .5742187500, cky[deg]=         .5273437501
+New Gain[dB]=        8.5199687621, ckx[deg]=         .5898437500, cky[deg]=         .5429687502, dif_dB =         .0000843173, Angle Step[deg]=         .0312500000
+ Gain.dB_err=  1.000000000000000E-002, Gain.deg_err=  1.000000000000000E-002
+ ckx_step=  1.562500000000000E-002, iloop_c=          6
+Old Gain[dB]=        8.5199687621, ckx[deg]=         .5898437500, cky[deg]=         .5429687502
+New Gain[dB]=        8.5200093112, ckx[deg]=         .5820312500, cky[deg]=         .5507812501, dif_dB =         .0000405492, Angle Step[deg]=         .0156250000
+ Gain.dB_err=  1.000000000000000E-002, Gain.deg_err=  1.000000000000000E-002
+ ckx_step=  7.812500000000000E-003, iloop_c=          7
+Old Gain[dB]=        8.5200093112, ckx[deg]=         .5820312500, cky[deg]=         .5507812501
+New Gain[dB]=        8.5200139155, ckx[deg]=         .5781250000, cky[deg]=         .5546875001, dif_dB =         .0000046042, Angle Step[deg]=         .0078125000
+ Gain.dB_err=  1.000000000000000E-002, Gain.deg_err=  1.000000000000000E-002
+ Exl =        8.198656375308694       30.711362424745920
+ Eyr =        8.520013915489731      -61.222111769172470
+ AR1=      13.717048661109750, AR2=  6.864485153800305E-001
+ AR1-AR2=      13.030600145729720, AR1+AR2=      14.403497176489780
+ dif_phs[deg] (Eyr/Exl) =      -91.933474193918390
+ AR_dB =  -4.350353350104387E-001
+ Tilt_ang[deg] =      -68.822018829535550
+--------------------------------------------------------------------------------
+Gain
+Tot=Al+Be [dBi] =    11.37371
+Al [dBi] =     8.19866
+Be [dBi] =     8.52001
+Gain error[dB]  =      .01000
+Gain error[deg] =      .01000
+dir_kx [deg]=      .57813
+dir_ky [deg]=      .55469
+dir_az [deg]=      .57815
+dir_el [deg]=      .55469
+dir_al [deg]=      .57813
+dir_be [deg]=      .55477
+dir_th [deg]=      .80120
+dir_ph [deg]=    43.81478
+AR     [dB] =     -.43504
+Tilt   [deg]=   -68.82202
+--------------------------------------------------------------------------------
+PNF_find_Gain : end
+====================================================================================================
+====================================================================================================
+PNF_find_BW : start
+icoord=  0
+isel_comp=  3, isel_mc=  3
+Error Limit : [dB]=      .00010, [deg]=      .00010
+BW.comp=Tot=Al+Be
+Gain [dB]=    11.37371, Az[deg]=      .54299, El[deg]=      .49609
+Target [dB]=     8.37371
+Angle Step Limit[deg]=      .00010
+PNF_find_BW : end
+====================================================================================================
+====================================================================================================
+PNF_find_BW : start
+icoord=  0
+isel_comp=  3, isel_mc=  1
+Error Limit : [dB]=      .00010, [deg]=      .00010
+BW.comp=Al
+Gain1 [dB]=     8.20369, Az[deg]=      .47267, El[deg]=      .44141
+Target [dB]=     5.20369
+Angle Step Limit[deg]=      .00010
+PNF_find_BW : end
+====================================================================================================
+====================================================================================================
+PNF_find_BW : start
+icoord=  0
+isel_comp=  3, isel_mc=  2
+Error Limit : [dB]=      .00010, [deg]=      .00010
+BW.comp=Be
+Gain2 [dB]=     8.52001, Az[deg]=      .57815, El[deg]=      .55469
+Target [dB]=     5.52001
+Angle Step Limit[deg]=      .00010
+PNF_find_BW : end
+====================================================================================================
+--------------------------------------------------------------------------------
+Beamwidth
+Al
+BW Level[dB] =    -3.00000
+BW error[dB] =      .01000
+BW error[deg]=      .01000
+     kx [deg]=     7.67969
+     kx1[deg]=    -3.18359
+     kx2[deg]=     4.49609
+     ky [deg]=     7.34375
+     ky1[deg]=    -3.19141
+     ky2[deg]=     4.15234
+     az [deg]=     7.67992
+     az1[deg]=    -3.18369
+     az2[deg]=     4.49623
+     el [deg]=     7.34375
+     el1[deg]=    -3.19141
+     el2[deg]=     4.15234
+     al [deg]=     7.67969
+     al1[deg]=    -3.18359
+     al2[deg]=     4.49609
+     be [deg]=     7.36009
+     be1[deg]=    -3.19657
+     be2[deg]=     4.16352
+--------------------------------------------------------------------------------
+--------------------------------------------------------------------------------
+Beamwidth
+Be
+BW Level[dB] =    -3.00000
+BW error[dB] =      .01000
+BW error[deg]=      .01000
+     kx [deg]=     7.00000
+     kx1[deg]=    -2.94531
+     kx2[deg]=     4.05469
+     ky [deg]=     7.30469
+     ky1[deg]=    -3.07813
+     ky2[deg]=     4.22656
+     az [deg]=     7.00033
+     az1[deg]=    -2.94545
+     az2[deg]=     4.05488
+     el [deg]=     7.30469
+     el1[deg]=    -3.07813
+     el2[deg]=     4.22656
+     al [deg]=     7.00000
+     al1[deg]=    -2.94531
+     al2[deg]=     4.05469
+     be [deg]=     7.32136
+     be1[deg]=    -3.08288
+     be2[deg]=     4.23848
+--------------------------------------------------------------------------------
+--------------------------------------------------------------------------------
+Beamwidth
+Tot=Al+Be
+BW Level[dB] =    -3.00000
+BW error[dB] =      .01000
+BW error[deg]=      .01000
+     kx [deg]=     7.32813
+     kx1[deg]=    -3.05859
+     kx2[deg]=     4.26953
+     ky [deg]=     7.32813
+     ky1[deg]=    -3.13672
+     ky2[deg]=     4.19141
+     az [deg]=     7.32840
+     az1[deg]=    -3.05871
+     az2[deg]=     4.26969
+     el [deg]=     7.32813
+     el1[deg]=    -3.13672
+     el2[deg]=     4.19141
+     al [deg]=     7.32813
+     al1[deg]=    -3.05859
+     al2[deg]=     4.26953
+     be [deg]=     7.34468
+     be1[deg]=    -3.14170
+     be2[deg]=     4.20298
+--------------------------------------------------------------------------------
+--------------------------------------------------------------------------------
+Side Lobe Level
+comp=Al/G_Hor
+SLL      [dB] =    -9.93526
+SLL error[dB] =      .00000
+SLL error[deg]=      .00000
+  dir_kx [deg]=   -11.00000
+  dir_ky [deg]=      .00000
+  dir_az [deg]=   -11.00000
+  dir_el [deg]=      .00000
+  dir_al [deg]=   -11.00000
+  dir_be [deg]=      .00000
+  dir_th [deg]=    11.00000
+  dir_ph [deg]=   180.00000
+--------------------------------------------------------------------------------
+--------------------------------------------------------------------------------
+Side Lobe Level
+comp=Be/G_Ver
+SLL      [dB] =    -9.11644
+SLL error[dB] =      .00000
+SLL error[deg]=      .00000
+  dir_kx [deg]=   -10.00000
+  dir_ky [deg]=    -1.00000
+  dir_az [deg]=   -10.00154
+  dir_el [deg]=    -1.00000
+  dir_al [deg]=   -10.00000
+  dir_be [deg]=      .00000
+  dir_th [deg]=    10.05090
+  dir_ph [deg]=  -174.26079
+--------------------------------------------------------------------------------
+--------------------------------------------------------------------------------
+Side Lobe Level
+comp=Tot=Al+Be/G_Tot
+SLL      [dB] =    -9.55424
+SLL error[dB] =      .00000
+SLL error[deg]=      .00000
+  dir_kx [deg]=   -11.00000
+  dir_ky [deg]=      .00000
+  dir_az [deg]=   -11.00000
+  dir_el [deg]=      .00000
+  dir_al [deg]=   -11.00000
+  dir_be [deg]=      .00000
+  dir_th [deg]=    11.00000
+  dir_ph [deg]=   180.00000
+--------------------------------------------------------------------------------
+--------------------------------------------------------------------------------
+Side Lobe Level
+comp=Al/G_Al
+SLL      [dB] =    -9.93526
+SLL error[dB] =      .00000
+SLL error[deg]=      .00000
+  dir_kx [deg]=   -11.00000
+  dir_ky [deg]=      .00000
+  dir_az [deg]=   -11.00000
+  dir_el [deg]=      .00000
+  dir_al [deg]=   -11.00000
+  dir_be [deg]=      .00000
+  dir_th [deg]=    11.00000
+  dir_ph [deg]=   180.00000
+--------------------------------------------------------------------------------
+--------------------------------------------------------------------------------
+Side Lobe Level
+comp=Be/G_Be
+SLL      [dB] =    -9.16892
+SLL error[dB] =      .00000
+SLL error[deg]=      .00000
+  dir_kx [deg]=   -10.00000
+  dir_ky [deg]=      .00000
+  dir_az [deg]=   -10.00000
+  dir_el [deg]=      .00000
+  dir_al [deg]=   -10.00000
+  dir_be [deg]=      .00000
+  dir_th [deg]=    10.00000
+  dir_ph [deg]=   180.00000
+--------------------------------------------------------------------------------
+--------------------------------------------------------------------------------
+Side Lobe Level
+comp=Tot=Al+Be/G_Tot
+SLL      [dB] =    -9.55424
+SLL error[dB] =      .00000
+SLL error[deg]=      .00000
+  dir_kx [deg]=   -11.00000
+  dir_ky [deg]=      .00000
+  dir_az [deg]=   -11.00000
+  dir_el [deg]=      .00000
+  dir_al [deg]=   -11.00000
+  dir_be [deg]=      .00000
+  dir_th [deg]=    11.00000
+  dir_ph [deg]=   180.00000
+--------------------------------------------------------------------------------
+--------------------------------------------------------------------------------
+Side Lobe Level
+comp=Al/G_Al
+SLL      [dB] =   -11.17666
+SLL error[dB] =      .00000
+SLL error[deg]=      .00000
+  dir_kx [deg]=     1.00000
+  dir_ky [deg]=   -11.00000
+  dir_az [deg]=     1.01872
+  dir_el [deg]=   -11.00000
+  dir_al [deg]=     1.00000
+  dir_be [deg]=   -11.20418
+  dir_th [deg]=    11.04649
+  dir_ph [deg]=   -84.77396
+--------------------------------------------------------------------------------
+--------------------------------------------------------------------------------
+Side Lobe Level
+comp=Be/G_Be
+SLL      [dB] =   -11.75336
+SLL error[dB] =      .00000
+SLL error[deg]=      .00000
+  dir_kx [deg]=     1.00000
+  dir_ky [deg]=   -11.00000
+  dir_az [deg]=     1.01872
+  dir_el [deg]=   -11.00000
+  dir_al [deg]=     1.00000
+  dir_be [deg]=   -11.20418
+  dir_th [deg]=    11.04649
+  dir_ph [deg]=   -84.77396
+--------------------------------------------------------------------------------
+--------------------------------------------------------------------------------
+Side Lobe Level
+comp=Tot=Al+Be/G_Tot
+SLL      [dB] =   -11.46462
+SLL error[dB] =      .00000
+SLL error[deg]=      .00000
+  dir_kx [deg]=     1.00000
+  dir_ky [deg]=   -11.00000
+  dir_az [deg]=     1.01872
+  dir_el [deg]=   -11.00000
+  dir_al [deg]=     1.00000
+  dir_be [deg]=   -11.20418
+  dir_th [deg]=    11.04649
+  dir_ph [deg]=   -84.77396
+--------------------------------------------------------------------------------
+====================================================================================================
+Save_FF_2comp_Asc22
+file_name= D:\TEST\FF_DFT\P_Temp_01_01_P2.pab
+ifbp_proc (0=PNFM, 1=CNFM, 2=SNFM) =  0
+iFF_FFT_coord = (0=kx-ky, 1=Az-El, 2=Al-Be, 3=Th-Ph) =  0
+iFF_FFT_k_unit= (0:[deg], 1:[rad], 2:[/k0]) =  0
+iFF_DFT_coord     =  0
+iFF_DFT_coord_unit=  0
+iMain_Plane_Cut_On =  0
+iSatCom_Spec_On =  0
+FF Limit Region
+  x1=   -89.00000  x2=    89.00000
+  y1=   -89.00000  y2=    89.00000
+Data File Format =  1
+====================================================================================================
+fwrite_xy_limit_ff_cmat3 : File Unit=  2
+ixd=  179, iyd=  179
+X Range :  -.890000E+002 ~   .890000E+002
+Y Range :  -.890000E+002 ~   .890000E+002
+ 
+Saving X Range :  -.890000E+002 ~   .890000E+002
+Saving Y Range :  -.890000E+002 ~   .890000E+002
+ 
+Saving X Range Index :         1       179       179
+Saving Y Range Index :         1       179       179
+c_form=(7E17.8E3)
+ff_comp1 : Max=     8.42539     90     91
+ff_comp2 : Max=     8.43865     91     90
+ Component transformation finished
+----------------------------------------------------------------------------------------------------
+cal_fix_gain : start
+ ig=          3
+ ikx_max=         91, iky_max=         90
+ gain1_dB=       8.143875728991699, gain2_dB=       8.438648029556195
+ dir_kx=       1.000000000054047, dir_ky=  0.000000000000000E+000
+ dir_al=       1.000000000054047, dir_be=  0.000000000000000E+000
+ dir_az=       1.000000000108094, dir_el=  0.000000000000000E+000
+ dir_th=       1.000000000107890, dir_ph=  0.000000000000000E+000
+ ig=          2
+ ikx_max=         91, iky_max=         90
+ gain1_dB=       8.143875728991699, gain2_dB=       8.438648029556195
+ dir_kx=       1.000000000054047, dir_ky=  0.000000000000000E+000
+ dir_al=       1.000000000054047, dir_be=  0.000000000000000E+000
+ dir_az=       1.000000000108094, dir_el=  0.000000000000000E+000
+ dir_th=       1.000000000107890, dir_ph=  0.000000000000000E+000
+ ig=          1
+ ikx_max=         90, iky_max=         91
+ gain1_dB=       8.425390952272220, gain2_dB=       8.130079939675799
+ dir_kx=  0.000000000000000E+000, dir_ky=       1.000000000054047
+ dir_al=  0.000000000000000E+000, dir_be=       1.000152297212335
+ dir_az=  0.000000000000000E+000, dir_el=       1.000000000054047
+ dir_th=       1.000000000107890, dir_ph=      90.000000004864210
+ 
+Axial Ratio
+ ig=          1
+ Exl =        8.425390952272220       82.171278218550680
+ Eyr =        8.130079939675799       -6.162385402042663
+ AR1=      13.460292529975710, AR2=  6.019093875385915E-001
+ AR1-AR2=      12.858383142437120, AR1+AR2=      14.062201917514300
+ dif_phs[deg] (Eyr/Exl) =      -88.333663620593360
+ AR_dB =  -3.886696729652946E-001
+ Tilt_ang[deg] =       20.267296820215290
+ ig=          2
+ Exl =        8.143875728991699      177.685572876012200
+ Eyr =        8.438648029556195       85.370464896909990
+ AR1=      13.502252558327780, AR2=  7.120092334791109E-001
+ AR1-AR2=      12.790243324848670, AR1+AR2=      14.214261791806890
+ dif_phs[deg] (Eyr/Exl) =      -92.315107979102240
+ AR_dB =  -4.584550313210118E-001
+ Tilt_ang[deg] =      -65.019872949027760
+ ig=          3
+ Exl =        8.143875728991699      177.685572876012200
+ Eyr =        8.438648029556195       85.370464896909990
+ AR1=      13.502252558327780, AR2=  7.120092334791109E-001
+ AR1-AR2=      12.790243324848670, AR1+AR2=      14.214261791806890
+ dif_phs[deg] (Eyr/Exl) =      -92.315107979102240
+ AR_dB =  -4.584550313210118E-001
+ Tilt_ang[deg] =      -65.019872949027760
+----------------------------------------------------------------------------------------------------
+--------------------------------------------------------------------------------
+Beamwidth
+*
+BW Level[dB] =    -3.00000
+BW error[dB] =      .01000
+BW error[deg]=      .01000
+     kx [deg]=      .00000
+     kx1[deg]=      .00000
+     kx2[deg]=      .00000
+     ky [deg]=      .00000
+     ky1[deg]=      .00000
+     ky2[deg]=      .00000
+     az [deg]=      .00000
+     az1[deg]=      .00000
+     az2[deg]=      .00000
+     el [deg]=      .00000
+     el1[deg]=      .00000
+     el2[deg]=      .00000
+     al [deg]=      .00000
+     al1[deg]=      .00000
+     al2[deg]=      .00000
+     be [deg]=      .00000
+     be1[deg]=      .00000
+     be2[deg]=      .00000
+--------------------------------------------------------------------------------
+--------------------------------------------------------------------------------
+Beamwidth
+*
+BW Level[dB] =    -3.00000
+BW error[dB] =      .01000
+BW error[deg]=      .01000
+     kx [deg]=      .00000
+     kx1[deg]=      .00000
+     kx2[deg]=      .00000
+     ky [deg]=      .00000
+     ky1[deg]=      .00000
+     ky2[deg]=      .00000
+     az [deg]=      .00000
+     az1[deg]=      .00000
+     az2[deg]=      .00000
+     el [deg]=      .00000
+     el1[deg]=      .00000
+     el2[deg]=      .00000
+     al [deg]=      .00000
+     al1[deg]=      .00000
+     al2[deg]=      .00000
+     be [deg]=      .00000
+     be1[deg]=      .00000
+     be2[deg]=      .00000
+--------------------------------------------------------------------------------
+--------------------------------------------------------------------------------
+Beamwidth
+*
+BW Level[dB] =    -3.00000
+BW error[dB] =      .01000
+BW error[deg]=      .01000
+     kx [deg]=      .00000
+     kx1[deg]=      .00000
+     kx2[deg]=      .00000
+     ky [deg]=      .00000
+     ky1[deg]=      .00000
+     ky2[deg]=      .00000
+     az [deg]=      .00000
+     az1[deg]=      .00000
+     az2[deg]=      .00000
+     el [deg]=      .00000
+     el1[deg]=      .00000
+     el2[deg]=      .00000
+     al [deg]=      .00000
+     al1[deg]=      .00000
+     al2[deg]=      .00000
+     be [deg]=      .00000
+     be1[deg]=      .00000
+     be2[deg]=      .00000
+--------------------------------------------------------------------------------
+--------------------------------------------------------------------------------
+Side Lobe Level
+comp=Th/G_Th
+SLL      [dB] =   -10.15696
+SLL error[dB] =      .00000
+SLL error[deg]=      .00000
+  dir_kx [deg]=   -11.00000
+  dir_ky [deg]=      .00000
+  dir_az [deg]=   -11.00000
+  dir_el [deg]=      .00000
+  dir_al [deg]=   -11.00000
+  dir_be [deg]=      .00000
+  dir_th [deg]=    11.00000
+  dir_ph [deg]=   180.00000
+--------------------------------------------------------------------------------
+--------------------------------------------------------------------------------
+Side Lobe Level
+comp=Ph/G_Ph
+SLL      [dB] =    -9.07607
+SLL error[dB] =      .00000
+SLL error[deg]=      .00000
+  dir_kx [deg]=   -10.00000
+  dir_ky [deg]=    -1.00000
+  dir_az [deg]=   -10.00154
+  dir_el [deg]=    -1.00000
+  dir_al [deg]=   -10.00000
+  dir_be [deg]=      .00000
+  dir_th [deg]=    10.05090
+  dir_ph [deg]=  -174.26079
+--------------------------------------------------------------------------------
+--------------------------------------------------------------------------------
+Side Lobe Level
+comp=Tot=Th+Ph/G_Tot
+SLL      [dB] =    -9.48459
+SLL error[dB] =      .00000
+SLL error[deg]=      .00000
+  dir_kx [deg]=   -11.00000
+  dir_ky [deg]=      .00000
+  dir_az [deg]=   -11.00000
+  dir_el [deg]=      .00000
+  dir_al [deg]=   -11.00000
+  dir_be [deg]=      .00000
+  dir_th [deg]=    11.00000
+  dir_ph [deg]=   180.00000
+--------------------------------------------------------------------------------
+--------------------------------------------------------------------------------
+Side Lobe Level
+comp=Th/G_Th
+SLL      [dB] =   -10.26514
+SLL error[dB] =      .00000
+SLL error[deg]=      .00000
+  dir_kx [deg]=   -12.00000
+  dir_ky [deg]=     1.00000
+  dir_az [deg]=   -12.00186
+  dir_el [deg]=     1.00000
+  dir_al [deg]=   -12.00000
+  dir_be [deg]=     1.04534
+  dir_th [deg]=    12.04283
+  dir_ph [deg]=   175.20176
+--------------------------------------------------------------------------------
+--------------------------------------------------------------------------------
+Side Lobe Level
+comp=Ph/G_Ph
+SLL      [dB] =    -9.08755
+SLL error[dB] =      .00000
+SLL error[deg]=      .00000
+  dir_kx [deg]=   -10.00000
+  dir_ky [deg]=      .00000
+  dir_az [deg]=   -10.00000
+  dir_el [deg]=      .00000
+  dir_al [deg]=   -10.00000
+  dir_be [deg]=      .00000
+  dir_th [deg]=    10.00000
+  dir_ph [deg]=   180.00000
+--------------------------------------------------------------------------------
+--------------------------------------------------------------------------------
+Side Lobe Level
+comp=Tot=Th+Ph/G_Tot
+SLL      [dB] =    -9.48459
+SLL error[dB] =      .00000
+SLL error[deg]=      .00000
+  dir_kx [deg]=   -11.00000
+  dir_ky [deg]=      .00000
+  dir_az [deg]=   -11.00000
+  dir_el [deg]=      .00000
+  dir_al [deg]=   -11.00000
+  dir_be [deg]=      .00000
+  dir_th [deg]=    11.00000
+  dir_ph [deg]=   180.00000
+--------------------------------------------------------------------------------
+--------------------------------------------------------------------------------
+Side Lobe Level
+comp=Th/G_Th
+SLL      [dB] =   -11.08785
+SLL error[dB] =      .00000
+SLL error[deg]=      .00000
+  dir_kx [deg]=      .00000
+  dir_ky [deg]=   -11.00000
+  dir_az [deg]=      .00000
+  dir_el [deg]=   -11.00000
+  dir_al [deg]=      .00000
+  dir_be [deg]=   -11.20072
+  dir_th [deg]=    11.00000
+  dir_ph [deg]=   -90.00000
+--------------------------------------------------------------------------------
+--------------------------------------------------------------------------------
+Side Lobe Level
+comp=Ph/G_Ph
+SLL      [dB] =   -11.35279
+SLL error[dB] =      .00000
+SLL error[deg]=      .00000
+  dir_kx [deg]=     1.00000
+  dir_ky [deg]=   -11.00000
+  dir_az [deg]=     1.01872
+  dir_el [deg]=   -11.00000
+  dir_al [deg]=     1.00000
+  dir_be [deg]=   -11.20418
+  dir_th [deg]=    11.04649
+  dir_ph [deg]=   -84.77396
+--------------------------------------------------------------------------------
+--------------------------------------------------------------------------------
+Side Lobe Level
+comp=Tot=Th+Ph/G_Tot
+SLL      [dB] =   -11.39497
+SLL error[dB] =      .00000
+SLL error[deg]=      .00000
+  dir_kx [deg]=     1.00000
+  dir_ky [deg]=   -11.00000
+  dir_az [deg]=     1.01872
+  dir_el [deg]=   -11.00000
+  dir_al [deg]=     1.00000
+  dir_be [deg]=   -11.20418
+  dir_th [deg]=    11.04649
+  dir_ph [deg]=   -84.77396
+--------------------------------------------------------------------------------
+====================================================================================================
+Save_FF_2comp_Asc22
+file_name= D:\TEST\FF_DFT\P_Temp_01_01_P2.ptp
+ifbp_proc (0=PNFM, 1=CNFM, 2=SNFM) =  0
+iFF_FFT_coord = (0=kx-ky, 1=Az-El, 2=Al-Be, 3=Th-Ph) =  0
+iFF_FFT_k_unit= (0:[deg], 1:[rad], 2:[/k0]) =  0
+iFF_DFT_coord     =  0
+iFF_DFT_coord_unit=  0
+iMain_Plane_Cut_On =  0
+iSatCom_Spec_On =  0
+FF Limit Region
+  x1=   -89.00000  x2=    89.00000
+  y1=   -89.00000  y2=    89.00000
+Data File Format =  1
+====================================================================================================
+fwrite_xy_limit_ff_cmat3 : File Unit=  2
+ixd=  179, iyd=  179
+X Range :  -.890000E+002 ~   .890000E+002
+Y Range :  -.890000E+002 ~   .890000E+002
+ 
+Saving X Range :  -.890000E+002 ~   .890000E+002
+Saving Y Range :  -.890000E+002 ~   .890000E+002
+ 
+Saving X Range Index :         1       179       179
+Saving Y Range Index :         1       179       179
+c_form=(7E17.8E3)
+ff_comp1 : Max=    11.30104     91     90
+ff_comp2 : Max=   -12.77470     85     86
+ Component transformation finished
+----------------------------------------------------------------------------------------------------
+cal_fix_gain : start
+ ig=          3
+ ikx_max=         91, iky_max=         90
+ gain1_dB=      11.301039979438030, gain2_dB=     -20.271927378884310
+ dir_kx=       1.000000000054047, dir_ky=  0.000000000000000E+000
+ dir_al=       1.000000000054047, dir_be=  0.000000000000000E+000
+ dir_az=       1.000000000108094, dir_el=  0.000000000000000E+000
+ dir_th=       1.000000000107890, dir_ph=  0.000000000000000E+000
+ ig=          2
+ ikx_max=         85, iky_max=         86
+ gain1_dB=      -4.966673832448699, gain2_dB=     -12.774701244906770
+ dir_kx=      -5.000000000270235, dir_ky=      -4.000000000216187
+ dir_al=      -5.000000000270235, dir_be=      -4.040476819443128
+ dir_az=      -5.012240693670662, dir_el=      -4.000000000216187
+ dir_th=       6.409501378661418, dir_ph=    -141.327415091323500
+ ig=          1
+ ikx_max=         91, iky_max=         90
+ gain1_dB=      11.301039979438030, gain2_dB=     -20.271927378884310
+ dir_kx=       1.000000000054047, dir_ky=  0.000000000000000E+000
+ dir_al=       1.000000000054047, dir_be=  0.000000000000000E+000
+ dir_az=       1.000000000108094, dir_el=  0.000000000000000E+000
+ dir_th=       1.000000000107890, dir_ph=  0.000000000000000E+000
+ 
+Axial Ratio
+ ig=          1
+ Exl =       11.301039979438030      176.508376196250200
+ Eyr =      -20.271927378884310      -53.451877864367890
+ dif_phs[deg] (Eyr/Exl) =      -92.315107979102240
+ AR_dB =  -4.584550313210118E-001
+ Tilt_ang[deg] =      -65.019872949027760
+ ig=          2
+ Exl =       -4.966673832448699      147.361810145908500
+ Eyr =      -12.774701244906770     -125.865907980051500
+ dif_phs[deg] (Eyr/Exl) =     -134.247567989029600
+ AR_dB =       -7.504870426296773
+ Tilt_ang[deg] =      -43.386140946957770
+ ig=          3
+ Exl =       11.301039979438030      176.508376196250200
+ Eyr =      -20.271927378884310      -53.451877864367890
+ dif_phs[deg] (Eyr/Exl) =      -92.315107979102240
+ AR_dB =  -4.584550313210118E-001
+ Tilt_ang[deg] =      -65.019872949027760
+----------------------------------------------------------------------------------------------------
+====================================================================================================
+PNF_find_Gain : start
+icoord=  0
+isel_comp=  5, isel_mc=  3
+Error Limit : [dB]=      .00010, [deg]=      .00010
+ gain_loop_limit_no=      20.000000
+--------------------------------------------------------------------------------
+Gain
+Tot=LH+RHCP [dBi] =    11.30406
+LHCP [dBi] =    11.30104
+RHCP [dBi] =   -20.27193
+Gain error[dB]  =      .01000
+Gain error[deg] =      .01000
+dir_kx [deg]=     1.00000
+dir_ky [deg]=      .00000
+dir_az [deg]=     1.00000
+dir_el [deg]=      .00000
+dir_al [deg]=     1.00000
+dir_be [deg]=      .00000
+dir_th [deg]=     1.00000
+dir_ph [deg]=      .00000
+AR     [dB] =     -.45846
+Tilt   [deg]=   -65.01987
+--------------------------------------------------------------------------------
+Old Gain[dB]=       11.3040622717, ckx[deg]=        1.0000000001, cky[deg]=         .0000000000
+New Gain[dB]=       11.3734230389, ckx[deg]=         .5000000000, cky[deg]=         .5000000001, dif_dB =         .0693607673, Angle Step[deg]=        1.0000000000
+ Gain.dB_err=  1.000000000000000E-002, Gain.deg_err=  1.000000000000000E-002
+ ckx_step=  5.000000000000000E-001, iloop_c=          1
+Old Gain[dB]=       11.3734230389, ckx[deg]=         .5000000000, cky[deg]=         .5000000001
+New Gain[dB]=       11.3575987552, ckx[deg]=         .7500000000, cky[deg]=         .2500000001, dif_dB =        -.0158242837, Angle Step[deg]=         .5000000000
+ Gain.dB_err=  1.000000000000000E-002, Gain.deg_err=  1.000000000000000E-002
+ ckx_step=  2.500000000000000E-001, iloop_c=          2
+Old Gain[dB]=       11.3734230389, ckx[deg]=         .5000000000, cky[deg]=         .5000000001
+New Gain[dB]=       11.3702207197, ckx[deg]=         .6250000000, cky[deg]=         .3750000001, dif_dB =        -.0032023192, Angle Step[deg]=         .2500000000
+ Gain.dB_err=  1.000000000000000E-002, Gain.deg_err=  1.000000000000000E-002
+ ckx_step=  1.250000000000000E-001, iloop_c=          3
+Old Gain[dB]=       11.3734230389, ckx[deg]=         .5000000000, cky[deg]=         .5000000001
+New Gain[dB]=       11.3730009946, ckx[deg]=         .5625000000, cky[deg]=         .4375000001, dif_dB =        -.0004220443, Angle Step[deg]=         .1250000000
+ Gain.dB_err=  1.000000000000000E-002, Gain.deg_err=  1.000000000000000E-002
+ ckx_step=  6.250000000000000E-002, iloop_c=          4
+Old Gain[dB]=       11.3734230389, ckx[deg]=         .5000000000, cky[deg]=         .5000000001
+New Gain[dB]=       11.3735071451, ckx[deg]=         .5312500000, cky[deg]=         .4687500002, dif_dB =         .0000841062, Angle Step[deg]=         .0625000000
+ Gain.dB_err=  1.000000000000000E-002, Gain.deg_err=  1.000000000000000E-002
+ ckx_step=  3.125000000000000E-002, iloop_c=          5
+Old Gain[dB]=       11.3735071451, ckx[deg]=         .5312500000, cky[deg]=         .4687500002
+New Gain[dB]=       11.3736721783, ckx[deg]=         .5468750000, cky[deg]=         .4843750002, dif_dB =         .0001650332, Angle Step[deg]=         .0312500000
+ Gain.dB_err=  1.000000000000000E-002, Gain.deg_err=  1.000000000000000E-002
+ ckx_step=  1.562500000000000E-002, iloop_c=          6
+Old Gain[dB]=       11.3736721783, ckx[deg]=         .5468750000, cky[deg]=         .4843750002
+New Gain[dB]=       11.3737039549, ckx[deg]=         .5390625000, cky[deg]=         .4921875001, dif_dB =         .0000317766, Angle Step[deg]=         .0156250000
+ Gain.dB_err=  1.000000000000000E-002, Gain.deg_err=  1.000000000000000E-002
+ ckx_step=  7.812500000000000E-003, iloop_c=          7
+Old Gain[dB]=       11.3737039549, ckx[deg]=         .5390625000, cky[deg]=         .4921875001
+New Gain[dB]=       11.3737085552, ckx[deg]=         .5429687500, cky[deg]=         .4960937502, dif_dB =         .0000046004, Angle Step[deg]=         .0078125000
+ Gain.dB_err=  1.000000000000000E-002, Gain.deg_err=  1.000000000000000E-002
+ Exl =       11.370972433435970       29.772709923996650
+ Eyr =      -20.634148268507400      166.387707226273800
+ dif_phs[deg] (Eyr/Exl) =      -91.976468412805590
+ AR_dB =  -4.361938371307670E-001
+ Tilt_ang[deg] =      -68.307498615183760
+--------------------------------------------------------------------------------
+Gain
+Tot=LH+RHCP [dBi] =    11.37371
+LHCP [dBi] =    11.37097
+RHCP [dBi] =   -20.63415
+Gain error[dB]  =      .01000
+Gain error[deg] =      .01000
+dir_kx [deg]=      .54297
+dir_ky [deg]=      .49609
+dir_az [deg]=      .54299
+dir_el [deg]=      .49609
+dir_al [deg]=      .54297
+dir_be [deg]=      .49616
+dir_th [deg]=      .73549
+dir_ph [deg]=    42.41705
+AR     [dB] =     -.43619
+Tilt   [deg]=   -68.30750
+--------------------------------------------------------------------------------
+PNF_find_Gain : end
+====================================================================================================
+====================================================================================================
+PNF_find_Gain : start
+icoord=  0
+isel_comp=  5, isel_mc=  1
+Error Limit : [dB]=      .00010, [deg]=      .00010
+ gain_loop_limit_no=      20.000000
+--------------------------------------------------------------------------------
+Gain
+Tot=LH+RHCP [dBi] =    11.37371
+LHCP [dBi] =    11.37097
+RHCP [dBi] =   -20.63415
+Gain error[dB]  =      .01000
+Gain error[deg] =      .01000
+dir_kx [deg]=      .54297
+dir_ky [deg]=      .49609
+dir_az [deg]=      .54299
+dir_el [deg]=      .49609
+dir_al [deg]=      .54297
+dir_be [deg]=      .49616
+dir_th [deg]=      .73549
+dir_ph [deg]=    42.41705
+AR     [dB] =     -.43619
+Tilt   [deg]=   -68.30750
+--------------------------------------------------------------------------------
+Old Gain[dB]=       11.3709724334, ckx[deg]=         .5429687500, cky[deg]=         .4960937502
+New Gain[dB]=       11.2957971602, ckx[deg]=         .0429687500, cky[deg]=         .9960937503, dif_dB =        -.0751752732, Angle Step[deg]=        1.0000000000
+ Gain.dB_err=  1.000000000000000E-002, Gain.deg_err=  1.000000000000000E-002
+ ckx_step=  5.000000000000000E-001, iloop_c=          1
+Old Gain[dB]=       11.3709724334, ckx[deg]=         .5429687500, cky[deg]=         .4960937502
+New Gain[dB]=       11.3526572449, ckx[deg]=         .2929687500, cky[deg]=         .7460937502, dif_dB =        -.0183151886, Angle Step[deg]=         .5000000000
+ Gain.dB_err=  1.000000000000000E-002, Gain.deg_err=  1.000000000000000E-002
+ ckx_step=  2.500000000000000E-001, iloop_c=          2
+Old Gain[dB]=       11.3709724334, ckx[deg]=         .5429687500, cky[deg]=         .4960937502
+New Gain[dB]=       11.3665650313, ckx[deg]=         .4179687500, cky[deg]=         .6210937502, dif_dB =        -.0044074021, Angle Step[deg]=         .2500000000
+ Gain.dB_err=  1.000000000000000E-002, Gain.deg_err=  1.000000000000000E-002
+ ckx_step=  1.250000000000000E-001, iloop_c=          3
+Old Gain[dB]=       11.3709724334, ckx[deg]=         .5429687500, cky[deg]=         .4960937502
+New Gain[dB]=       11.3699502282, ckx[deg]=         .4804687500, cky[deg]=         .5585937502, dif_dB =        -.0010222052, Angle Step[deg]=         .1250000000
+ Gain.dB_err=  1.000000000000000E-002, Gain.deg_err=  1.000000000000000E-002
+ ckx_step=  6.250000000000000E-002, iloop_c=          4
+Old Gain[dB]=       11.3709724334, ckx[deg]=         .5429687500, cky[deg]=         .4960937502
+New Gain[dB]=       11.3707561000, ckx[deg]=         .5117187500, cky[deg]=         .5273437501, dif_dB =        -.0002163334, Angle Step[deg]=         .0625000000
+ Gain.dB_err=  1.000000000000000E-002, Gain.deg_err=  1.000000000000000E-002
+ ckx_step=  3.125000000000000E-002, iloop_c=          5
+Old Gain[dB]=       11.3709724334, ckx[deg]=         .5429687500, cky[deg]=         .4960937502
+New Gain[dB]=       11.3709378929, ckx[deg]=         .5273437500, cky[deg]=         .5117187501, dif_dB =        -.0000345406, Angle Step[deg]=         .0312500000
+ Gain.dB_err=  1.000000000000000E-002, Gain.deg_err=  1.000000000000000E-002
+ ckx_step=  1.562500000000000E-002, iloop_c=          6
+Old Gain[dB]=       11.3709724334, ckx[deg]=         .5429687500, cky[deg]=         .4960937502
+New Gain[dB]=       11.3709735620, ckx[deg]=         .5351562500, cky[deg]=         .5039062501, dif_dB =         .0000011286, Angle Step[deg]=         .0156250000
+ Gain.dB_err=  1.000000000000000E-002, Gain.deg_err=  1.000000000000000E-002
+ ckx_step=  7.812500000000000E-003, iloop_c=          7
+Old Gain[dB]=       11.3709735620, ckx[deg]=         .5351562500, cky[deg]=         .5039062501
+New Gain[dB]=       11.3709775965, ckx[deg]=         .5390625000, cky[deg]=         .5000000002, dif_dB =         .0000040345, Angle Step[deg]=         .0078125000
+ Gain.dB_err=  1.000000000000000E-002, Gain.deg_err=  1.000000000000000E-002
+ Exl =       11.370977596498770       29.758880692693830
+ Eyr =      -20.639564216327960      166.416704694148100
+ dif_phs[deg] (Eyr/Exl) =      -91.973673244839430
+ AR_dB =  -4.359215667842351E-001
+ Tilt_ang[deg] =      -68.328911964725620
+--------------------------------------------------------------------------------
+Gain
+Tot=LH+RHCP [dBi] =    11.37371
+LHCP [dBi] =    11.37098
+RHCP [dBi] =   -20.63956
+Gain error[dB]  =      .01000
+Gain error[deg] =      .01000
+dir_kx [deg]=      .53906
+dir_ky [deg]=      .50000
+dir_az [deg]=      .53908
+dir_el [deg]=      .50000
+dir_al [deg]=      .53906
+dir_be [deg]=      .50006
+dir_th [deg]=      .73526
+dir_ph [deg]=    42.84710
+AR     [dB] =     -.43592
+Tilt   [deg]=   -68.32891
+--------------------------------------------------------------------------------
+PNF_find_Gain : end
+====================================================================================================
+====================================================================================================
+PNF_find_Gain : start
+icoord=  0
+isel_comp=  5, isel_mc=  2
+Error Limit : [dB]=      .00010, [deg]=      .00010
+ gain_loop_limit_no=      20.000000
+--------------------------------------------------------------------------------
+Gain
+Tot=LH+RHCP [dBi] =    11.37371
+LHCP [dBi] =    11.37097
+RHCP [dBi] =   -20.63415
+Gain error[dB]  =      .01000
+Gain error[deg] =      .01000
+dir_kx [deg]=      .54297
+dir_ky [deg]=      .49609
+dir_az [deg]=      .54299
+dir_el [deg]=      .49609
+dir_al [deg]=      .54297
+dir_be [deg]=      .49616
+dir_th [deg]=      .73549
+dir_ph [deg]=    42.41705
+AR     [dB] =     -.43619
+Tilt   [deg]=   -68.30750
+--------------------------------------------------------------------------------
+Old Gain[dB]=      -20.6341482685, ckx[deg]=         .5429687500, cky[deg]=         .4960937502
+New Gain[dB]=      -13.1076247671, ckx[deg]=       -3.9570312502, cky[deg]=       -4.0039062502, dif_dB =        7.5265235014, Angle Step[deg]=        1.0000000000
+ Gain.dB_err=  1.000000000000000E-002, Gain.deg_err=  1.000000000000000E-002
+ ckx_step=  5.000000000000000E-001, iloop_c=          1
+Old Gain[dB]=      -13.1076247671, ckx[deg]=       -3.9570312502, cky[deg]=       -4.0039062502
+New Gain[dB]=      -12.8016263407, ckx[deg]=       -5.2070312503, cky[deg]=       -4.2539062507, dif_dB =         .3059984264, Angle Step[deg]=         .5000000000
+ Gain.dB_err=  1.000000000000000E-002, Gain.deg_err=  1.000000000000000E-002
+ ckx_step=  2.500000000000000E-001, iloop_c=          2
+Old Gain[dB]=      -12.8016263407, ckx[deg]=       -5.2070312503, cky[deg]=       -4.2539062507
+New Gain[dB]=      -12.7799366629, ckx[deg]=       -5.0820312503, cky[deg]=       -4.1289062513, dif_dB =         .0216896778, Angle Step[deg]=         .2500000000
+ Gain.dB_err=  1.000000000000000E-002, Gain.deg_err=  1.000000000000000E-002
+ ckx_step=  1.250000000000000E-001, iloop_c=          3
+Old Gain[dB]=      -12.7799366629, ckx[deg]=       -5.0820312503, cky[deg]=       -4.1289062513
+New Gain[dB]=      -12.7753241090, ckx[deg]=       -5.0195312503, cky[deg]=       -4.0664062513, dif_dB =         .0046125539, Angle Step[deg]=         .1250000000
+ Gain.dB_err=  1.000000000000000E-002, Gain.deg_err=  1.000000000000000E-002
+ ckx_step=  6.250000000000000E-002, iloop_c=          4
+Old Gain[dB]=      -12.7753241090, ckx[deg]=       -5.0195312503, cky[deg]=       -4.0664062513
+New Gain[dB]=      -12.7747182352, ckx[deg]=       -4.9882812503, cky[deg]=       -4.0351562513, dif_dB =         .0006058738, Angle Step[deg]=         .0625000000
+ Gain.dB_err=  1.000000000000000E-002, Gain.deg_err=  1.000000000000000E-002
+ ckx_step=  3.125000000000000E-002, iloop_c=          5
+Old Gain[dB]=      -12.7747182352, ckx[deg]=       -4.9882812503, cky[deg]=       -4.0351562513
+New Gain[dB]=      -12.7745121654, ckx[deg]=       -5.0039062503, cky[deg]=       -4.0195312511, dif_dB =         .0002060698, Angle Step[deg]=         .0312500000
+ Gain.dB_err=  1.000000000000000E-002, Gain.deg_err=  1.000000000000000E-002
+ ckx_step=  1.562500000000000E-002, iloop_c=          6
+Old Gain[dB]=      -12.7745121654, ckx[deg]=       -5.0039062503, cky[deg]=       -4.0195312511
+New Gain[dB]=      -12.7745166006, ckx[deg]=       -5.0117187503, cky[deg]=       -4.0273437511, dif_dB =        -.0000044352, Angle Step[deg]=         .0156250000
+ Gain.dB_err=  1.000000000000000E-002, Gain.deg_err=  1.000000000000000E-002
+ ckx_step=  7.812500000000000E-003, iloop_c=          7
+Old Gain[dB]=      -12.7745121654, ckx[deg]=       -5.0039062503, cky[deg]=       -4.0195312511
+New Gain[dB]=      -12.7745051784, ckx[deg]=       -5.0078125003, cky[deg]=       -4.0234375011, dif_dB =         .0000069870, Angle Step[deg]=         .0078125000
+ Gain.dB_err=  1.000000000000000E-002, Gain.deg_err=  1.000000000000000E-002
+ Exl =       -5.106720738762872       11.927114626769290
+ Eyr =      -12.774505178439100       98.882020637281390
+ dif_phs[deg] (Eyr/Exl) =     -134.902315063349800
+ AR_dB =       -7.643255219384319
+ Tilt_ang[deg] =      -43.477453005450090
+--------------------------------------------------------------------------------
+Gain
+Tot=LH+RHCP [dBi] =    11.37371
+LHCP [dBi] =    -5.10672
+RHCP [dBi] =   -12.77451
+Gain error[dB]  =      .01000
+Gain error[deg] =      .01000
+dir_kx [deg]=    -5.00781
+dir_ky [deg]=    -4.02344
+dir_az [deg]=    -5.02022
+dir_el [deg]=    -4.02344
+dir_al [deg]=    -5.00781
+dir_be [deg]=    -4.06437
+dir_th [deg]=     6.43033
+dir_ph [deg]=  -141.20785
+AR     [dB] =    -7.64326
+Tilt   [deg]=   -43.47745
+--------------------------------------------------------------------------------
+PNF_find_Gain : end
+====================================================================================================
+====================================================================================================
+PNF_find_BW : start
+icoord=  0
+isel_comp=  5, isel_mc=  3
+Error Limit : [dB]=      .00010, [deg]=      .00010
+BW.comp=Tot=LH+RH
+Gain [dB]=    11.37371, Az[deg]=      .54299, El[deg]=      .49609
+Target [dB]=     8.37371
+Angle Step Limit[deg]=      .00010
+PNF_find_BW : end
+====================================================================================================
+====================================================================================================
+PNF_find_BW : start
+icoord=  0
+isel_comp=  5, isel_mc=  1
+Error Limit : [dB]=      .00010, [deg]=      .00010
+BW.comp=LHCP
+Gain1 [dB]=    11.37098, Az[deg]=      .53908, El[deg]=      .50000
+Target [dB]=     8.37098
+Angle Step Limit[deg]=      .00010
+PNF_find_BW : end
+====================================================================================================
+====================================================================================================
+PNF_find_BW : start
+icoord=  0
+isel_comp=  5, isel_mc=  2
+Error Limit : [dB]=      .00010, [deg]=      .00010
+BW.comp=RHCP
+Gain2 [dB]=   -12.77451, Az[deg]=    -5.02022, El[deg]=    -4.02344
+Target [dB]=   -15.77451
+Angle Step Limit[deg]=      .00010
+PNF_find_BW : end
+====================================================================================================
+--------------------------------------------------------------------------------
+Beamwidth
+LHCP
+BW Level[dB] =    -3.00000
+BW error[dB] =      .01000
+BW error[deg]=      .01000
+     kx [deg]=     7.33203
+     kx1[deg]=    -3.06250
+     kx2[deg]=     4.26953
+     ky [deg]=     7.32813
+     ky1[deg]=    -3.13281
+     ky2[deg]=     4.19531
+     az [deg]=     7.33231
+     az1[deg]=    -3.06262
+     az2[deg]=     4.26969
+     el [deg]=     7.32813
+     el1[deg]=    -3.13281
+     el2[deg]=     4.19531
+     al [deg]=     7.33203
+     al1[deg]=    -3.06250
+     al2[deg]=     4.26953
+     be [deg]=     7.34469
+     be1[deg]=    -3.13777
+     be2[deg]=     4.20692
+--------------------------------------------------------------------------------
+--------------------------------------------------------------------------------
+Beamwidth
+RHCP
+BW Level[dB] =    -3.00000
+BW error[dB] =      .01000
+BW error[deg]=      .01000
+     kx [deg]=     8.52344
+     kx1[deg]=   -10.71875
+     kx2[deg]=    -2.19531
+     ky [deg]=     7.50000
+     ky1[deg]=    -9.09375
+     ky2[deg]=    -1.59375
+     az [deg]=     8.54481
+     az1[deg]=   -10.74555
+     az2[deg]=    -2.20074
+     el [deg]=     7.50000
+     el1[deg]=    -9.09375
+     el2[deg]=    -1.59375
+     al [deg]=     8.52344
+     al1[deg]=   -10.71875
+     al2[deg]=    -2.19531
+     be [deg]=     7.67219
+     be1[deg]=    -9.27880
+     be2[deg]=    -1.60661
+--------------------------------------------------------------------------------
+--------------------------------------------------------------------------------
+Beamwidth
+Tot=LH+RH
+BW Level[dB] =    -3.00000
+BW error[dB] =      .01000
+BW error[deg]=      .01000
+     kx [deg]=     7.32813
+     kx1[deg]=    -3.05859
+     kx2[deg]=     4.26953
+     ky [deg]=     7.32813
+     ky1[deg]=    -3.13672
+     ky2[deg]=     4.19141
+     az [deg]=     7.32840
+     az1[deg]=    -3.05871
+     az2[deg]=     4.26969
+     el [deg]=     7.32813
+     el1[deg]=    -3.13672
+     el2[deg]=     4.19141
+     al [deg]=     7.32813
+     al1[deg]=    -3.05859
+     al2[deg]=     4.26953
+     be [deg]=     7.34468
+     be1[deg]=    -3.14170
+     be2[deg]=     4.20298
+--------------------------------------------------------------------------------
+--------------------------------------------------------------------------------
+Side Lobe Level
+comp=LHCP/G_LH
+SLL      [dB] =    -9.56821
+SLL error[dB] =      .00000
+SLL error[deg]=      .00000
+  dir_kx [deg]=   -11.00000
+  dir_ky [deg]=      .00000
+  dir_az [deg]=   -11.00000
+  dir_el [deg]=      .00000
+  dir_al [deg]=   -11.00000
+  dir_be [deg]=      .00000
+  dir_th [deg]=    11.00000
+  dir_ph [deg]=   180.00000
+--------------------------------------------------------------------------------
+--------------------------------------------------------------------------------
+Side Lobe Level
+comp=RHCP/G_RH
+SLL      [dB] =     -.74018
+SLL error[dB] =      .00000
+SLL error[deg]=      .00000
+  dir_kx [deg]=    -5.00000
+  dir_ky [deg]=     8.00000
+  dir_az [deg]=    -5.04926
+  dir_el [deg]=     8.00000
+  dir_al [deg]=    -5.00000
+  dir_be [deg]=      .00000
+  dir_th [deg]=     9.45141
+  dir_ph [deg]=   122.05644
+--------------------------------------------------------------------------------
+--------------------------------------------------------------------------------
+Side Lobe Level
+comp=Tot=LH+RH/G_Tot
+SLL      [dB] =    -9.55424
+SLL error[dB] =      .00000
+SLL error[deg]=      .00000
+  dir_kx [deg]=   -11.00000
+  dir_ky [deg]=      .00000
+  dir_az [deg]=   -11.00000
+  dir_el [deg]=      .00000
+  dir_al [deg]=   -11.00000
+  dir_be [deg]=      .00000
+  dir_th [deg]=    11.00000
+  dir_ph [deg]=   180.00000
+--------------------------------------------------------------------------------
+--------------------------------------------------------------------------------
+Side Lobe Level
+comp=LHCP/G_LH
+SLL      [dB] =    -9.56821
+SLL error[dB] =      .00000
+SLL error[deg]=      .00000
+  dir_kx [deg]=   -11.00000
+  dir_ky [deg]=      .00000
+  dir_az [deg]=   -11.00000
+  dir_el [deg]=      .00000
+  dir_al [deg]=   -11.00000
+  dir_be [deg]=      .00000
+  dir_th [deg]=    11.00000
+  dir_ph [deg]=   180.00000
+--------------------------------------------------------------------------------
+--------------------------------------------------------------------------------
+Side Lobe Level
+comp=RHCP/G_RH
+SLL      [dB] =    -3.94743
+SLL error[dB] =      .00000
+SLL error[deg]=      .00000
+  dir_kx [deg]=   -30.00000
+  dir_ky [deg]=    -4.00000
+  dir_az [deg]=   -30.08081
+  dir_el [deg]=    -4.00000
+  dir_al [deg]=   -30.00000
+  dir_be [deg]=    -5.34821
+  dir_th [deg]=    30.32090
+  dir_ph [deg]=  -172.05776
+--------------------------------------------------------------------------------
+--------------------------------------------------------------------------------
+Side Lobe Level
+comp=Tot=LH+RH/G_Tot
+SLL      [dB] =    -9.55424
+SLL error[dB] =      .00000
+SLL error[deg]=      .00000
+  dir_kx [deg]=   -11.00000
+  dir_ky [deg]=      .00000
+  dir_az [deg]=   -11.00000
+  dir_el [deg]=      .00000
+  dir_al [deg]=   -11.00000
+  dir_be [deg]=      .00000
+  dir_th [deg]=    11.00000
+  dir_ph [deg]=   180.00000
+--------------------------------------------------------------------------------
+--------------------------------------------------------------------------------
+Side Lobe Level
+comp=LHCP/G_LH
+SLL      [dB] =   -11.47011
+SLL error[dB] =      .00000
+SLL error[deg]=      .00000
+  dir_kx [deg]=     1.00000
+  dir_ky [deg]=   -11.00000
+  dir_az [deg]=     1.01872
+  dir_el [deg]=   -11.00000
+  dir_al [deg]=     1.00000
+  dir_be [deg]=   -11.20418
+  dir_th [deg]=    11.04649
+  dir_ph [deg]=   -84.77396
+--------------------------------------------------------------------------------
+--------------------------------------------------------------------------------
+Side Lobe Level
+comp=RHCP/G_RH
+SLL      [dB] =     -.74018
+SLL error[dB] =      .00000
+SLL error[deg]=      .00000
+  dir_kx [deg]=    -5.00000
+  dir_ky [deg]=     8.00000
+  dir_az [deg]=    -5.04926
+  dir_el [deg]=     8.00000
+  dir_al [deg]=    -5.00000
+  dir_be [deg]=     8.13980
+  dir_th [deg]=     9.45141
+  dir_ph [deg]=   122.05644
+--------------------------------------------------------------------------------
+--------------------------------------------------------------------------------
+Side Lobe Level
+comp=Tot=LH+RH/G_Tot
+SLL      [dB] =   -11.46462
+SLL error[dB] =      .00000
+SLL error[deg]=      .00000
+  dir_kx [deg]=     1.00000
+  dir_ky [deg]=   -11.00000
+  dir_az [deg]=     1.01872
+  dir_el [deg]=   -11.00000
+  dir_al [deg]=     1.00000
+  dir_be [deg]=   -11.20418
+  dir_th [deg]=    11.04649
+  dir_ph [deg]=   -84.77396
+--------------------------------------------------------------------------------
+====================================================================================================
+Save_FF_2comp_Asc22
+file_name= D:\TEST\FF_DFT\P_Temp_01_01_P2.plr
+ifbp_proc (0=PNFM, 1=CNFM, 2=SNFM) =  0
+iFF_FFT_coord = (0=kx-ky, 1=Az-El, 2=Al-Be, 3=Th-Ph) =  0
+iFF_FFT_k_unit= (0:[deg], 1:[rad], 2:[/k0]) =  0
+iFF_DFT_coord     =  0
+iFF_DFT_coord_unit=  0
+iMain_Plane_Cut_On =  0
+iSatCom_Spec_On =  0
+FF Limit Region
+  x1=   -89.00000  x2=    89.00000
+  y1=   -89.00000  y2=    89.00000
+Data File Format =  1
+====================================================================================================
+fwrite_xy_limit_ff_cmat3 : File Unit=  2
+ixd=  179, iyd=  179
+X Range :  -.890000E+002 ~   .890000E+002
+Y Range :  -.890000E+002 ~   .890000E+002
+ 
+Saving X Range :  -.890000E+002 ~   .890000E+002
+Saving Y Range :  -.890000E+002 ~   .890000E+002
+ 
+Saving X Range Index :         1       179       179
+Saving Y Range Index :         1       179       179
+c_form=(7E17.8E3)
+**************************************************
+
+Far-Field 계산 완료
+
+**************************************************
+ bpp.iBP_on=          0, iFF_FFT_coord=          0
+**************************************************
+is_error =   0
+Planar Near-Field 계산 완료
+계산 시간  : Start= 11/20/26   13:05:31 ~ Stop= 11/20/26   13:06:00
+
+**************************************************
