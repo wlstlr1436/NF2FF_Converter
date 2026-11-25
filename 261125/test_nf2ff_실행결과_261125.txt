@@ -1,0 +1,104 @@
+=== test_nf2ff (Octave 11.3.0) ===
+
+T1 parser
+  PASS  P2 size/header                 63x63x2, roll [90 0]
+  PASS  P2 coordinates                 X -14.88..14.88, step 0.48 cm
+  PASS  P2 Emax vs header              -20.1197 dB @ (1.92, 1.92) cm
+  PASS  P1 == roll-90 step of P2       single-step file stays 2-D
+
+T2 direction / sign / beamwidth (Rayleigh-Sommerfeld synthetic NF)
+  PASS  HPBW phi=0 (7.2 deg)           7.16 deg (ref 7.21)
+  PASS  HPBW phi=90 (7.2 deg)          7.16 deg (ref 7.21)
+  PASS  peak at boresight              0.00 / 0.00 deg
+  PASS  main-lobe shape (<0.5 dB)      max dev 0.06 dB
+  PASS  +10 deg tilt peak              9.73 deg (expect +10)
+
+T3 odd / even grid size
+  PASS  zero frequency at center       N = 63 and 252
+  PASS  odd N peak / HPBW              peak 0.00 deg, HPBW 6.63 deg
+
+T4 probe aperture spectrum and coupling
+  PASS  analytic G vs numeric          max rel err 2.6e-08
+  PASS  two coupling routes agree      max rel diff 1.2e-15
+  PASS  inversion recovers E_theta/E_phi max rel err 2.6e-08
+
+T5 Ludwig-3 principal planes
+  PASS  phi=0 plane                    max abs err 3.6e-08
+  PASS  phi=90 plane                   max abs err 3.6e-08
+
+T6 pattern cuts
+  PASS  monotonic, in range, no NaN    67 / 67 points
+  PASS  negative theta present         min -59.1 / -59.1 deg
+  PASS  symmetric input -> symmetric cut max asym 0.0e+00 dB
+
+T7 direct DFT and new pipeline
+  PASS  DFT = FFT (padding 1x)         N = 63, max rel err 4.7e-16
+  PASS  DFT = FFT (padding 4x)         N = 252, max rel err 7.7e-16
+  PASS  DFT = FFT (even N = 62)        max rel err 4.8e-16
+  PASS  vector_far_field: axes = matrix points same output
+  PASS  pipeline HPBW phi=0, 90 (7.2 deg) 7.09 / 7.12 deg (ref 7.21)
+  PASS  pipeline peak at boresight     0.00 / 0.00 deg
+  PASS  pipeline +10 deg tilt peak (phi=90 cut) 10.00 deg (expect +10)
+
+T8 far-field coordinate systems
+  PASS  kx-ky              |r|=1, principal planes 1.1e-15 / 1.3e-13 / 1.3e-13
+  PASS  Azimuth-Elevation  |r|=1, principal planes 1.3e-15 / 1.0e-13 / 1.0e-13
+  PASS  Alpha-Beta         |r|=1, principal planes 1.3e-15 / 1.0e-13 / 1.0e-13
+  PASS  Theta-Phi          |r|=1, principal planes 6.7e-16 / 1.0e-13 / 1.0e-13
+  PASS  grid -> direction -> grid      max err 2.2e-12 deg
+  PASS  Theta-Phi: theta < 0 is phi + 180 max err 2.8e-14 deg
+  PASS  angle_unit deg/rad//k0         '/k0' rejected for Theta-Phi
+  PASS  Theta-Phi second cut = phi 90 row 16.60 / 33.23 deg (ref 16.62 / 33.25)
+  PASS  ff_grid axis override          Theta-Phi -90:0.5:90 x -90:1:90, [] = default
+
+T9 field components
+  PASS  Horizontal-Vertical power      max rel err 5.0e-16
+  PASS  Azimuth-Elevation   power      max rel err 5.0e-16
+  PASS  Alpha-Beta          power      max rel err 5.0e-16
+  PASS  LHCP-RHCP           power      max rel err 7.5e-16
+  PASS  Azimuth-Elevation   = H/V on axes max err 2.4e-16
+  PASS  Alpha-Beta          = H/V on axes max err 1.6e-16
+  PASS  circular: Ey = -j Ex is LHCP only reference .ffd naming, e^{+jwt}
+
+T10 folder scan and P1/P2 selection
+  PASS  P2 > P1 > no suffix, one per measurement a/P1 b/P2 c/P2 d/ e/P1 f/P2
+  PASS  folder without .nfp -> empty
+
+T11 result struct by frequency
+  PASS  sorted by frequency, ties keep order x y z w
+
+T12 .ffd number format (E17.8)
+  PASS  Th/Ph columns: E17.8 strings   48 lines, 17 chars per field
+  PASS  dB/deg columns of a unit field Total = .30103000E+001
+
+T13 .ffd writer round trip (reference values -> file)
+  PASS  line count                     65864 (reference 65864)
+  PASS  header lines 1-66              0 differing []
+  PASS  header time / path lines       lines 2, 3, 49, 53
+  PASS  data: Th..RHCP[deg] columns identical 65341 of 65341 lines
+  PASS  data: Total column within 3e-6 dB max diff 1.0e-06 dB
+  PASS  footer analysis setup (217 lines) 0 differing []
+  PASS  footer file-name lines         lines 65411, 65417, 65426
+  PASS  footer NFD header copy = .nfp header 239 lines
+  PASS  gain_mode constant (C = 5 dB)  max dev 5.0e-07 dB
+  PASS  gain_mode relative (Total peak = 0 dB) C = -12.0227 dB
+  PASS  sll_on = 0 -> sidelobe tables zero lines 24-26, 32-34, 40-42, 65527
+  PASS  coarse grid (Th 1, Ph 2 deg)   16471 data lines
+  PASS  ffd_write rejects bad input    gain_mode, constant NaN, components
+
+T14 pipeline vs reference .ffd
+  PASS  01_01 grid and invalid points  181 x 361, 362 invalid
+  PASS  01_01 Total within 10 dB of peak mean 0.0000, std 0.0000 dB (gain offset 38.482 dB)
+  PASS  01_01 LHCP phase within 10 dB  rms 0.0000 deg
+  PASS  01_01 RHCP (info only)         amp rms 0.00 dB, phase rms 0.0 deg within 10 dB of its peak
+  SKIP  Temp_02_01_P2.nfp / P_Temp_02_01_P2.plr.ffd not found in this folder
+
+T16 settings class nf2ff_setup
+  FAIL  83 properties, defaults = pasted block 83 properties, 3 wrong saving_file_name,main_nf_data_file,cross_nf_data_
+file
+  PASS  validate: default passes, unsupported values rejected 12 of 12 rejected
+  PASS  dft_axes: default range, [] = default grid -90:0.5:90 x -90:1:90
+  PASS  dft_axes: invalid ranges rejected 7 of 7 rejected, Theta-Phi needs Phi stop 90
+  PASS  value semantics (copy)         original unchanged
+
+1 test(s) FAILED.
