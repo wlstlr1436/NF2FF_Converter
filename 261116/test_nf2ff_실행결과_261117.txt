@@ -1,0 +1,69 @@
+=== test_nf2ff (Octave 11.3.0) ===
+
+T1 parser
+  PASS  P2 size/header                 63x63x2, roll [90 0]
+  PASS  P2 coordinates                 X -14.88..14.88, step 0.48 cm
+  PASS  P2 Emax vs header              -20.1197 dB @ (1.92, 1.92) cm
+  PASS  P1 == roll-90 step of P2       single-step file stays 2-D
+
+T2 direction / sign / beamwidth (Rayleigh-Sommerfeld synthetic NF)
+  PASS  HPBW phi=0 (7.2 deg)           7.16 deg (ref 7.21)
+  PASS  HPBW phi=90 (7.2 deg)          7.16 deg (ref 7.21)
+  PASS  peak at boresight              0.00 / 0.00 deg
+  PASS  main-lobe shape (<0.5 dB)      max dev 0.06 dB
+  PASS  +10 deg tilt peak              9.73 deg (expect +10)
+
+T3 odd / even grid size
+  PASS  zero frequency at center       N = 63 and 252
+  PASS  odd N peak / HPBW              peak 0.00 deg, HPBW 6.63 deg
+
+T4 probe aperture spectrum and coupling
+  PASS  analytic G vs numeric          max rel err 2.6e-08
+  PASS  two coupling routes agree      max rel diff 1.2e-15
+  PASS  inversion recovers E_theta/E_phi max rel err 2.6e-08
+
+T5 Ludwig-3 principal planes
+  PASS  phi=0 plane                    max abs err 3.6e-08
+  PASS  phi=90 plane                   max abs err 3.6e-08
+
+T6 pattern cuts
+  PASS  monotonic, in range, no NaN    67 / 67 points
+  PASS  negative theta present         min -59.1 / -59.1 deg
+  PASS  symmetric input -> symmetric cut max asym 0.0e+00 dB
+
+T7 direct DFT and new pipeline
+  PASS  DFT = FFT (padding 1x)         N = 63, max rel err 4.7e-16
+  PASS  DFT = FFT (padding 4x)         N = 252, max rel err 7.7e-16
+  PASS  DFT = FFT (even N = 62)        max rel err 4.8e-16
+  PASS  vector_far_field: axes = matrix points same output
+  PASS  pipeline HPBW phi=0, 90 (7.2 deg) 7.09 / 7.12 deg (ref 7.21)
+  PASS  pipeline peak at boresight     0.00 / 0.00 deg
+  PASS  pipeline +10 deg tilt peak     10.00 deg (expect +10)
+
+T8 far-field coordinate systems
+  PASS  kx-ky              |r|=1, principal planes 1.1e-15 / 1.3e-13 / 1.3e-13
+  PASS  Azimuth-Elevation  |r|=1, principal planes 1.3e-15 / 1.0e-13 / 1.0e-13
+  PASS  Alpha-Beta         |r|=1, principal planes 1.3e-15 / 1.0e-13 / 1.0e-13
+  PASS  Theta-Phi          |r|=1, principal planes 6.7e-16 / 1.0e-13 / 1.0e-13
+  PASS  grid -> direction -> grid      max err 2.2e-12 deg
+  PASS  Theta-Phi: theta < 0 is phi + 180 max err 2.8e-14 deg
+  PASS  angle_unit deg/rad//k0         '/k0' rejected for Theta-Phi
+  PASS  Theta-Phi second cut = phi 90 row 16.60 / 33.23 deg (ref 16.62 / 33.25)
+
+T9 field components
+  PASS  Horizontal-Vertical power      max rel err 5.0e-16
+  PASS  Azimuth-Elevation   power      max rel err 5.0e-16
+  PASS  Alpha-Beta          power      max rel err 5.0e-16
+  PASS  LHCP-RHCP           power      max rel err 7.5e-16
+  PASS  Azimuth-Elevation   = H/V on axes max err 2.4e-16
+  PASS  Alpha-Beta          = H/V on axes max err 1.6e-16
+  PASS  circular: Ey = -j Ex is RHCP only IEEE sense, e^{+jwt}
+
+T10 folder scan and P1/P2 selection
+  PASS  P2 > P1 > no suffix, one per measurement a/P1 b/P2 c/P2 d/ e/P1 f/P2
+  PASS  folder without .nfp -> empty
+
+T11 result struct by frequency
+  PASS  sorted by frequency, ties keep order x y z w
+
+All tests passed.

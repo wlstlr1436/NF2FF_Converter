@@ -1,0 +1,29 @@
+============================================================
+ Planar NF2FF (vector, probe-corrected)
+ Folder      : E:\Near-Field_To_Far-Field\files_261116 (1 measurement(s))
+ Far-field   : kx-ky, deg, Horizontal-Vertical
+============================================================
+
+------------------------------------------------------------
+ [1/1] Temp_01_01
+------------------------------------------------------------
+ File        : Temp_01_01_P2.nfp
+ Frequency   : 22.000 GHz (lambda = 13.63 mm)
+ Probe dist. : 6.00 cm (4.40 lambda)
+ Probe       : 4.318 x 8.636 mm (W x H), H-pol roll = 0 deg
+ Scan        : 63 x 63 pts, step 0.48 cm (0.352 lambda)
+ AUT         : 9.6 x 9.6 cm, main pol = HP
+ Valid angle : +/-59.2 deg
+ Roll map    : E//X = roll 0 deg, E//Y = roll 90 deg
+ NF peak     : E//X -21.54 dB, E//Y -20.12 dB (header Emax -20.12 dB)
+ NF edge     : E//X max -21.3 / mean -34.9 dB, E//Y max -24.6 / mean -37.4 dB (rel. to peak)
+------------------------------------------------------------
+ Far-field Horizontal-Vertical (kx-ky), display +/-60 deg, 0 dB = max of both components
+   Horizontal : peak   -0.1 dB at theta = 0.00, phi = 0.0 deg | HPBW 6.72 (phi=0), 6.97 (phi=90) deg
+   Vertical   : peak    0.0 dB at theta = 0.00, phi = 0.0 deg | HPBW 7.37 (phi=0), 7.00 (phi=90) deg
+
+============================================================
+ ff_results  : 1 record(s), sorted by frequency
+    1    22.0000 GHz  Temp_01_01 (Temp_01_01_P2.nfp)
+ Figures     : <name>_NF.png, <name>_FF.png
+============================================================
